@@ -124,7 +124,7 @@
     <div class="card">
       <span class="kicker">Threat model</span>
       <h2 id="eardeck-title">🎧 EarDeck</h2>
-      <p class="muted">EarDeck is my free, open source AirPods tray app for Windows, built in Rust. Any Bluetooth device in range can broadcast anything and pick any name, so the main threat is someone nearby. Pick a side of the attack surface to see what could go wrong there and what stops it.</p>
+      <p class="muted">EarDeck is my AirPods tray app for Windows, built in Rust and sold on the Microsoft Store. Any Bluetooth device in range can broadcast anything and pick any name, so the main threat is someone nearby. Pick a side of the attack surface to see what could go wrong there and what stops it.</p>
 
       <div class="stat-row">
         <div class="stat"><strong>10</strong><span>threats modeled</span></div>
@@ -194,12 +194,12 @@
       <ul>
         <li>Fake broadcasts can't be fully stopped, because AirPods broadcasts are not authenticated. Someone nearby could show false battery levels or trigger a pause, but they can't reach your files or your audio.</li>
         <li>Pairing relies on the device's name, so only pick a device you just put in pairing mode.</li>
-        <li>Releases aren't code signed yet, so the releases page lists a SHA-256 value to check your download against.</li>
+        <li>The direct download isn't code signed. The Microsoft Store version is signed by Microsoft, so get it there if you want a signed copy.</li>
         <li>Malware already running as your user is out of scope, since it could already change anything EarDeck can.</li>
       </ul>
       <div class="btn-row">
-        <a class="btn btn-solid" href="https://github.com/diegoarivada/eardeck" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-branch"/></svg>View on GitHub</a>
-        <a class="btn btn-outline" href="https://github.com/diegoarivada/eardeck/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg>Read SECURITY.md</a>
+        <a class="btn btn-solid" href="https://apps.microsoft.com/detail/9PDFKDK74B6R" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg>Get it from the Microsoft Store</a>
+        <a class="btn btn-outline" href="eardeck-privacy.html"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg>Read the privacy policy</a>
       </div>
     </div>
   </section>
@@ -262,7 +262,7 @@
       <span class="ico red"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></span>
       <h2 id="report-title">📬 Found something?</h2>
       <p class="muted">If you find a security problem on this site, please email <a href="mailto:admin@diegoarivada.dev">admin@diegoarivada.dev</a> with the steps to reproduce it. This is a personal site, so there's no bug bounty, but I read every report.</p>
-      <p class="muted">For EarDeck, please use <a href="https://github.com/diegoarivada/eardeck/security/advisories/new" target="_blank" rel="noopener noreferrer">GitHub's private vulnerability reporting</a>.</p>
+      <p class="muted">The same address works for EarDeck. Please include the steps to reproduce it and the EarDeck version.</p>
     </div>
   </section>
 </main>
