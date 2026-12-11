@@ -1,7 +1,7 @@
 {
   "origin": "https://diegoarivada.dev",
   "statusUrl": "https://ultrobot-status.homelab-alerts.workers.dev/status",
-  "pages": ["index.html", "security.html", "coding.html", "apps.html", "eardeck.html", "homelab.html", "homelab-case-study.html", "agents.html", "pictures.html", "youtube.html", "games.html", "eardeck-privacy.html", "updateall-privacy.html", "deskhold-privacy.html", "cursorseam-privacy.html", "privacy.html", "thankyou.html", "404.html"],
+  "pages": ["index.html", "security.html", "coding.html", "apps.html", "eardeck.html", "homelab.html", "homelab-case-study.html", "agents.html", "pictures.html", "youtube.html", "games.html", "eardeck-privacy.html", "updateall-privacy.html", "deskhold-privacy.html", "panelglide-privacy.html", "privacy.html", "thankyou.html", "404.html"],
   "navAlias": { "homelab-case-study.html": "homelab.html" },
   "noSitemap": ["thankyou.html", "404.html"],
   "csp": {
