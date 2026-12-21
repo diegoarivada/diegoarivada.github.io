@@ -37,10 +37,12 @@ async function render(name, page, depth = 0) {
   for (const m of [...html.matchAll(/\{\{include:([a-z0-9-]+)\}\}/g)]) {
     html = html.replace(m[0], await render(m[1], page, depth + 1));
   }
-  if (name === 'header') {
-    const current = cfg.navAlias?.[page] || page;
-    // Only the plain nav links are written as <a href="...">, so this marks exactly one of them.
-    html = html.replace(`<a href="${current}">`, `<a href="${current}" aria-current="page">`);
+  if (name === 'header' || name === 'footer') {
+    // A page listed in navAlias (the case study) marks its parent section as "location", not "page".
+    const alias = cfg.navAlias?.[page];
+    const current = alias || page;
+    // Only the plain nav links are written as <a href="...">, so this marks exactly one link per partial.
+    html = html.replace(`<a href="${current}">`, `<a href="${current}" aria-current="${alias ? 'location' : 'page'}">`);
   }
   return html;
 }

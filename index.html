@@ -21,11 +21,11 @@
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/rubik-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="assets/css/tokens.css?v=c44ce4972e" />
-  <link rel="stylesheet" href="assets/css/site.css?v=bb88b220c0" />
+  <link rel="stylesheet" href="assets/css/tokens.css?v=61835f5eb9" />
+  <link rel="stylesheet" href="assets/css/site.css?v=717d3cfa05" />
   <script src="assets/js/theme-init.js?v=411765ce08"></script>
-  <script src="assets/js/site.js?v=2bce4d4b03" defer></script>
-  <script src="assets/js/ultrobot-status.js?v=f8b22fddc1" defer></script>
+  <script src="assets/js/site.js?v=df4fdce035" defer></script>
+  <script src="assets/js/ultrobot-status.js?v=04b397d2b3" defer></script>
 </head>
 <body>
 <!-- build:sprite -->
@@ -96,6 +96,8 @@
 </header>
 <!-- /build:header -->
 
+<main id="maincontent">
+
 <section class="hero" aria-labelledby="hero-title">
   <span class="orb orb-blue" aria-hidden="true"></span><span class="orb orb-red" aria-hidden="true"></span>
   <div class="hero-grid">
@@ -124,7 +126,7 @@
   </div>
 </section>
 
-<main id="maincontent" class="wrap">
+<div class="wrap">
   <section class="block" id="about" aria-labelledby="about-title">
     <div class="block-head"><div><span class="kicker">About</span><h2 id="about-title">A little about me</h2></div></div>
     <div class="about">
@@ -168,7 +170,7 @@
         <a class="more" href="security.html">Try to break it<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </article>
       <article class="card lift span-3">
-        <img class="app-logo" src="assets/img/logos/eardeck.svg" width="52" height="52" alt="" />
+        <img class="app-logo" src="assets/img/logos/eardeck.svg" width="52" height="52" alt="" loading="lazy" decoding="async" />
         <h3>EarDeck</h3>
         <p>A threat-modeled AirPods tray app for Windows, built in Rust. No admin rights, no drivers, no data sent anywhere. Now on the Microsoft Store.</p>
         <div class="links-row">
@@ -177,7 +179,7 @@
         </div>
       </article>
       <article class="card lift span-3">
-        <img class="app-logo" src="assets/img/logos/updateall-128.webp" width="52" height="52" alt="" />
+        <img class="app-logo" src="assets/img/logos/updateall-128.webp" width="52" height="52" alt="" loading="lazy" decoding="async" />
         <h3>UpdateAll</h3>
         <p>Update everything on your PC from one window: Windows, winget apps, npm and pip packages, and drivers. Version 1.0 is now on the Microsoft Store.</p>
         <a class="more" href="https://apps.microsoft.com/detail/9NJ2N5J1Q4DP" target="_blank" rel="noopener noreferrer">Get it from the Microsoft Store<svg class="i" aria-hidden="true"><use href="#i-external"/></svg></a>
@@ -189,7 +191,7 @@
         <a class="more" href="homelab-case-study.html">Read the case study<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </article>
       <article class="card lift span-3">
-        <img class="app-logo" src="assets/img/logos/local-video-studio.svg" width="52" height="52" alt="" />
+        <img class="app-logo" src="assets/img/logos/local-video-studio.svg" width="52" height="52" alt="" loading="lazy" decoding="async" />
         <h3>Local Video Studio</h3>
         <p>Type a topic and get a narrated YouTube video draft back. Free, open source, and it runs on your own PC.</p>
         <a class="more" href="https://github.com/diegoarivada/local-video-studio" target="_blank" rel="noopener noreferrer">Get it on GitHub<svg class="i" aria-hidden="true"><use href="#i-external"/></svg></a>
@@ -302,6 +304,7 @@
       </form>
     </div>
   </section>
+</div>
 </main>
 
 <!-- build:footer -->
@@ -309,7 +312,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="index.html" aria-label="Diego Rivada, home"><img class="monogram" src="favicon.svg" width="34" height="34" alt="" /><span class="brand-name">Diego Rivada</span></a>
+        <a class="brand" href="index.html" aria-label="Diego Rivada, home"><img class="monogram" src="favicon.svg" width="34" height="34" alt="" loading="lazy" decoding="async" /><span class="brand-name">Diego Rivada</span></a>
         <p>Product security engineer. I build small tools, run a homelab, and host my own AI.</p>
       </div>
       <nav class="foot-col" aria-label="Work">
@@ -327,7 +330,7 @@
         <a href="games.html">Games</a>
         <a href="resume.pdf">Resume</a>
       </nav>
-      <nav class="foot-col" aria-label="Site">
+      <nav class="foot-col" aria-label="Site info">
         <h2>Site</h2>
         <a href="index.html#contact">Contact</a>
         <a href="privacy.html">Privacy</a>

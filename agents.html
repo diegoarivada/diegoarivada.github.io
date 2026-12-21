@@ -19,11 +19,11 @@
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/rubik-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="assets/css/tokens.css?v=c44ce4972e" />
-  <link rel="stylesheet" href="assets/css/site.css?v=bb88b220c0" />
+  <link rel="stylesheet" href="assets/css/tokens.css?v=61835f5eb9" />
+  <link rel="stylesheet" href="assets/css/site.css?v=717d3cfa05" />
   <script src="assets/js/theme-init.js?v=411765ce08"></script>
-  <script src="assets/js/site.js?v=2bce4d4b03" defer></script>
-  <script src="assets/js/ultrobot-status.js?v=f8b22fddc1" defer></script>
+  <script src="assets/js/site.js?v=df4fdce035" defer></script>
+  <script src="assets/js/ultrobot-status.js?v=04b397d2b3" defer></script>
   <script src="assets/js/arcade-sound.js?v=ee1f7fd950" defer></script>
   <script src="assets/js/nap-game.js?v=91df4f2333" defer></script>
 </head>
@@ -96,6 +96,8 @@
 </header>
 <!-- /build:header -->
 
+<main id="maincontent">
+
 <section class="bot-hero" aria-labelledby="bot-title">
   <div class="stars" aria-hidden="true"></div><div class="moon" aria-hidden="true"></div>
   <div class="hero-grid">
@@ -126,7 +128,7 @@
   </div>
 </section>
 
-<main id="maincontent" class="wrap">
+<div class="wrap">
   <section class="block" id="nap-run" aria-labelledby="nap-title">
     <div class="card nap-card">
       <div class="block-head">
@@ -161,7 +163,7 @@
         <div><span class="kicker">Now building</span><h2 id="studio-title">🎬 UltroBot Studio</h2><p>The newest part of UltroBot turns a topic into a finished draft of a ~10-minute video for <a href="youtube.html">my YouTube channel</a>. I type what the video is about, and UltroBot plans it, writes it, voices it, and edits it. I review everything before it goes anywhere.</p></div>
         <a class="btn btn-outline" href="https://github.com/diegoarivada/local-video-studio" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-branch"/></svg>Local Video Studio</a>
       </div>
-      <div class="bar" aria-hidden="true"><i class="w-3" data-ub-bar></i></div>
+      <div class="bar" aria-hidden="true"><i class="w-5" data-ub-bar></i></div>
       <div class="pipeline">
         <div class="step" data-step="outline" data-state="done"><span class="st">Done</span><b>Outline</b>An editable plan</div>
         <div class="step" data-step="script" data-state="done"><span class="st">Done</span><b>Script</b>Written in my style, one chapter at a time</div>
@@ -186,6 +188,7 @@
       <li><span class="lane diego">Diego</span><span>Remote wake through Home Assistant</span><time datetime="2026-11-03">Nov 3</time></li>
     </ul>
   </section>
+</div>
 </main>
 
 <!-- build:footer -->
@@ -193,7 +196,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="index.html" aria-label="Diego Rivada, home"><img class="monogram" src="favicon.svg" width="34" height="34" alt="" /><span class="brand-name">Diego Rivada</span></a>
+        <a class="brand" href="index.html" aria-label="Diego Rivada, home"><img class="monogram" src="favicon.svg" width="34" height="34" alt="" loading="lazy" decoding="async" /><span class="brand-name">Diego Rivada</span></a>
         <p>Product security engineer. I build small tools, run a homelab, and host my own AI.</p>
       </div>
       <nav class="foot-col" aria-label="Work">
@@ -202,7 +205,7 @@
         <a href="coding.html">Coding</a>
         <a href="apps.html">Apps</a>
         <a href="homelab.html">Homelab</a>
-        <a href="agents.html">UltroBot</a>
+        <a href="agents.html" aria-current="page">UltroBot</a>
       </nav>
       <nav class="foot-col" aria-label="More">
         <h2>More</h2>
@@ -211,7 +214,7 @@
         <a href="games.html">Games</a>
         <a href="resume.pdf">Resume</a>
       </nav>
-      <nav class="foot-col" aria-label="Site">
+      <nav class="foot-col" aria-label="Site info">
         <h2>Site</h2>
         <a href="index.html#contact">Contact</a>
         <a href="privacy.html">Privacy</a>
