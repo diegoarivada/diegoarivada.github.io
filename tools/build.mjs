@@ -83,8 +83,14 @@ for (const page of cfg.pages) {
   // Cache busting: every local CSS/JS link gets ?v=<content hash>, so a browser never pairs new HTML with an old
   // cached stylesheet (Pages lets browsers reuse files for 10 minutes). Line endings are normalized so a Windows
   // checkout and CI produce the same hash.
-  for (const m of [...html.matchAll(/(href|src)="(assets\/(?:css|js)\/[\w.-]+\.(?:css|js))(?:\?v=[0-9a-f]+)?"/g)]) {
-    html = html.replace(m[0], `${m[1]}="${m[2]}?v=${await assetHash(m[2])}"`);
+  for (const m of [...html.matchAll(/(href|src)="(\/?)(assets\/(?:css|js)\/[\w.-]+\.(?:css|js))(?:\?v=[0-9a-f]+)?"/g)]) {
+    html = html.replace(m[0], `${m[1]}="${m[2]}${m[3]}?v=${await assetHash(m[3])}"`);
+  }
+  // Pages listed in rootRelative (the 404 page) are served at whatever URL was missing, such as /blog/old-post,
+  // so a relative "assets/css/site.css" would load from /blog/assets/... and fail. Make every local link start
+  // with "/". A <base> tag can't do this because the CSP sets base-uri 'none'.
+  if (cfg.rootRelative?.includes(page)) {
+    html = html.replace(/\b(href|src)="(?![a-z][a-z0-9+.-]*:|\/|#)([^"]+)"/gi, '$1="/$2"');
   }
   if (html !== before) {
     stale.push(page);
