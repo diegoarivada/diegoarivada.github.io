@@ -36,9 +36,19 @@
       menuBtn.setAttribute('aria-expanded', String(open));
       menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     };
-    menuBtn.addEventListener('click', () => setOpen(!nav.classList.contains('open')));
+    // The toggle comes after the nav in the page, so move focus into the opened menu or Tab would skip it.
+    menuBtn.addEventListener('click', () => {
+      const open = !nav.classList.contains('open');
+      setOpen(open);
+      if (open) nav.querySelector('a')?.focus();
+    });
     nav.addEventListener('click', e => { if (e.target.closest('a')) setOpen(false); });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
+    document.addEventListener('keydown', e => {
+      if (e.key !== 'Escape' || !nav.classList.contains('open')) return;
+      setOpen(false);
+      // Only pull focus back when it was in the menu, so Escape elsewhere (a game, a dialog) keeps its focus.
+      if (nav.contains(document.activeElement) || document.activeElement === menuBtn) menuBtn.focus();
+    });
   }
 
   // ---------- Scroll progress ----------

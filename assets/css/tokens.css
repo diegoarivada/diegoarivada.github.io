@@ -22,6 +22,12 @@
   --tint: rgba(10, 102, 194, 0.07);
   --tint-red: rgba(230, 57, 70, 0.09);
   --tint-ok: rgba(42, 157, 143, 0.12);
+  /* Small text and form borders that must pass WCAG AA (4.5:1 text, 3:1 borders). Dec 21, 2026. */
+  --ok-text: #1a6b61;
+  --warn-text: #8a5208;
+  --red-text: #c1121f;
+  --field-line: #78869a;
+  --on-blue: #fff;
   --glass: rgba(255, 255, 255, 0.74);
   --shadow: 0 1px 2px rgba(29, 53, 87, 0.06), 0 10px 30px rgba(29, 53, 87, 0.08);
   --shadow-lg: 0 2px 4px rgba(29, 53, 87, 0.06), 0 18px 44px rgba(29, 53, 87, 0.14);
@@ -46,6 +52,11 @@
   --tint: rgba(122, 167, 255, 0.12);
   --tint-red: rgba(240, 113, 127, 0.13);
   --tint-ok: rgba(95, 211, 195, 0.13);
+  --ok-text: #5fd3c3;
+  --warn-text: #f0b45a;
+  --red-text: #f0717f;
+  --field-line: #64738a;
+  --on-blue: #0b1220;
   --glass: rgba(11, 18, 32, 0.72);
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 30px rgba(0, 0, 0, 0.35);
   --shadow-lg: 0 2px 4px rgba(0, 0, 0, 0.3), 0 18px 44px rgba(0, 0, 0, 0.45);

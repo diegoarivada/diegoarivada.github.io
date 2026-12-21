@@ -15,16 +15,17 @@
   <meta property="og:description" content="See your AirPods battery, connect in one click, and auto-pause on Windows." />
   <meta property="og:image" content="https://diegoarivada.dev/assets/img/og.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"EarDeck","url":"https://diegoarivada.dev/eardeck.html","description":"Shows your AirPods battery on Windows, connects them in one click, and pauses music when you take one out.","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10, Windows 11","installUrl":"https://apps.microsoft.com/detail/9PDFKDK74B6R","author":{"@type":"Person","name":"Diego A. Rivada","url":"https://diegoarivada.dev/"}}</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/rubik-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="assets/css/tokens.css?v=c44ce4972e" />
-  <link rel="stylesheet" href="assets/css/site.css?v=bb88b220c0" />
+  <link rel="stylesheet" href="assets/css/tokens.css?v=61835f5eb9" />
+  <link rel="stylesheet" href="assets/css/site.css?v=717d3cfa05" />
   <script src="assets/js/theme-init.js?v=411765ce08"></script>
-  <script src="assets/js/site.js?v=2bce4d4b03" defer></script>
+  <script src="assets/js/site.js?v=df4fdce035" defer></script>
   <script src="assets/js/app-gallery.js?v=d1707c9981" defer></script>
-  <script src="assets/js/ultrobot-status.js?v=f8b22fddc1" defer></script>
+  <script src="assets/js/ultrobot-status.js?v=04b397d2b3" defer></script>
 </head>
 <body>
 <!-- build:sprite -->
@@ -95,6 +96,8 @@
 </header>
 <!-- /build:header -->
 
+<main id="maincontent">
+
 <section class="page-hero" aria-labelledby="page-title">
   <span class="orb orb-blue" aria-hidden="true"></span><span class="orb orb-red" aria-hidden="true"></span>
   <div class="inner">
@@ -108,11 +111,11 @@
   </div>
 </section>
 
-<main id="maincontent" class="wrap">
+<div class="wrap">
   <section class="block" aria-labelledby="look-title">
     <div class="block-head"><div><span class="kicker">A quick look</span><h2 id="look-title">Everything in one popup</h2><p>Click the EarDeck icon by your clock. Battery, connect, volume and your settings are all right there.</p></div></div>
     <div class="card app-card">
-      <div class="app-gallery" data-gallery data-interval="4800" tabindex="0" aria-roledescription="carousel" aria-label="EarDeck screenshots">
+      <div class="app-gallery" data-gallery data-interval="4800" tabindex="0" role="region" aria-roledescription="carousel" aria-label="EarDeck screenshots">
           <figure class="slide is-active" role="group" aria-roledescription="slide"><img src="assets/img/apps/eardeck-1.webp" srcset="assets/img/apps/eardeck-1-640.webp 640w, assets/img/apps/eardeck-1-960.webp 960w, assets/img/apps/eardeck-1.webp 1200w" sizes="(max-width: 760px) 100vw, 560px" alt="EarDeck popup by the clock showing AirPods Pro battery for the left bud, right bud, and case" width="1200" height="675" loading="eager" decoding="async" draggable="false" /></figure>
           <figure class="slide" role="group" aria-roledescription="slide"><img src="assets/img/apps/eardeck-2.webp" srcset="assets/img/apps/eardeck-2-640.webp 640w, assets/img/apps/eardeck-2-960.webp 960w, assets/img/apps/eardeck-2.webp 1200w" sizes="(max-width: 760px) 100vw, 560px" alt="Pairing new AirPods in EarDeck: open the case, hold the button, click Connect" width="1200" height="675" loading="lazy" decoding="async" draggable="false" /></figure>
           <figure class="slide" role="group" aria-roledescription="slide"><img src="assets/img/apps/eardeck-3.webp" srcset="assets/img/apps/eardeck-3-640.webp 640w, assets/img/apps/eardeck-3-960.webp 960w, assets/img/apps/eardeck-3.webp 1200w" sizes="(max-width: 760px) 100vw, 560px" alt="My Devices list for switching between paired AirPods" width="1200" height="675" loading="lazy" decoding="async" draggable="false" /></figure>
@@ -165,6 +168,7 @@
   </section>
 
   <p class="muted">EarDeck is an independent app and isn't affiliated with or endorsed by Apple or Microsoft. AirPods and Beats are trademarks of Apple Inc. Windows and Microsoft Store are trademarks of Microsoft Corporation.</p>
+</div>
 </main>
 
 <!-- build:footer -->
@@ -172,7 +176,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="index.html" aria-label="Diego Rivada, home"><img class="monogram" src="favicon.svg" width="34" height="34" alt="" /><span class="brand-name">Diego Rivada</span></a>
+        <a class="brand" href="index.html" aria-label="Diego Rivada, home"><img class="monogram" src="favicon.svg" width="34" height="34" alt="" loading="lazy" decoding="async" /><span class="brand-name">Diego Rivada</span></a>
         <p>Product security engineer. I build small tools, run a homelab, and host my own AI.</p>
       </div>
       <nav class="foot-col" aria-label="Work">
@@ -190,7 +194,7 @@
         <a href="games.html">Games</a>
         <a href="resume.pdf">Resume</a>
       </nav>
-      <nav class="foot-col" aria-label="Site">
+      <nav class="foot-col" aria-label="Site info">
         <h2>Site</h2>
         <a href="index.html#contact">Contact</a>
         <a href="privacy.html">Privacy</a>
