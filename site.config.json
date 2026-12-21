@@ -4,6 +4,7 @@
   "pages": ["index.html", "security.html", "coding.html", "apps.html", "eardeck.html", "homelab.html", "homelab-case-study.html", "agents.html", "pictures.html", "youtube.html", "games.html", "eardeck-privacy.html", "updateall-privacy.html", "deskhold-privacy.html", "glidebridge-privacy.html", "privacy.html", "thankyou.html", "404.html"],
   "navAlias": { "homelab-case-study.html": "homelab.html" },
   "noSitemap": ["thankyou.html", "404.html"],
+  "rootRelative": ["404.html"],
   "csp": {
     "base": {
       "default-src": ["'none'"],
