@@ -6,7 +6,7 @@
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const wait = ms => new Promise(r => setTimeout(r, ms));
   const script = set => { const s = document.createElement('script'); set(s); document.body.append(s); s.remove(); };
-  const outside = v => v.blockedURI.startsWith('https://example.com');
+  const outside = v => new URL(v.blockedURI, location.href).origin === 'https://example.com';
   const isScript = v => v.effectiveDirective.startsWith('script-src');
   // attack: what gets tried. match: is this violation ours? Each attack only counts its own.
   const probes = [
