@@ -2,30 +2,33 @@
 <html lang="en" class="ub-unknown">
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self' https://formspree.io https://ultrobot-status.homelab-alerts.workers.dev; frame-src 'self'; base-uri 'none'; form-action https://formspree.io" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self' https://formspree.io https://ultrobot-status.homelab-alerts.workers.dev; base-uri 'none'; form-action https://formspree.io" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>Diego A Rivada | Product Security Engineer</title>
-  <meta name="description" content="Diego A Rivada, Product Security Engineer and Backup Team Lead at Boeing securing commercial aircraft systems. Projects, experience, and contact." />
+  <meta name="description" content="Diego A. Rivada, full stack developer and product security engineer in aerospace. Try the live demos, see the apps, and get in touch." />
   <meta name="author" content="Diego A Rivada" />
   <link rel="canonical" href="https://diegoarivada.dev/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://diegoarivada.dev/" />
   <meta property="og:title" content="Diego A Rivada | Product Security Engineer" />
-  <meta property="og:description" content="Aircraft product security at Boeing, systems engineering at USC, and things I build because I want them to exist." />
+  <meta property="og:description" content="I build full stack software and think like the person attacking it." />
   <meta property="og:image" content="https://diegoarivada.dev/assets/img/og.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Diego A. Rivada","url":"https://diegoarivada.dev/","image":"https://diegoarivada.dev/assets/img/og.jpg","jobTitle":"Product Security Engineer","worksFor":{"@type":"Organization","name":"Boeing"},"alumniOf":{"@type":"CollegeOrUniversity","name":"University of Southern California"},"knowsAbout":["Product security","Systems engineering","Homelab infrastructure","Windows app development"],"sameAs":["https://github.com/diegoarivada","https://www.linkedin.com/in/diego-rivada/","https://www.youtube.com/@diegoarivada"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Diego A. Rivada","url":"https://diegoarivada.dev/","image":"https://diegoarivada.dev/assets/img/og.jpg","jobTitle":"Product Security Engineer","alumniOf":{"@type":"CollegeOrUniversity","name":"University of Southern California"},"knowsAbout":["Product security","Systems engineering","Homelab infrastructure","Windows app development"],"sameAs":["https://github.com/diegoarivada","https://www.linkedin.com/in/diego-rivada/","https://www.youtube.com/@diegoarivada"]}</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/rubik-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="assets/css/tokens.css?v=61835f5eb9" />
   <link rel="stylesheet" href="assets/css/site.css?v=7008799efe" />
+  <link rel="stylesheet" href="assets/css/home.css?v=5d75b904b5" />
   <script src="assets/js/theme-init.js?v=411765ce08"></script>
-  <script src="assets/js/site.js?v=df4fdce035" defer></script>
+  <script src="assets/js/site.js?v=5f15086126" defer></script>
   <script src="assets/js/ultrobot-status.js?v=04b397d2b3" defer></script>
+  <script src="assets/js/home.js?v=6ba5d4cfc8" defer></script>
+  <script src="assets/js/status-demo.js?v=1ae44afa10" type="module"></script>
 </head>
 <body>
 <!-- build:sprite -->
@@ -96,213 +99,176 @@
 </header>
 <!-- /build:header -->
 
-<main id="maincontent">
+<main id="maincontent" class="home">
 
-<section class="hero" aria-labelledby="hero-title">
-  <span class="orb orb-blue" aria-hidden="true"></span><span class="orb orb-red" aria-hidden="true"></span>
-  <div class="hero-grid">
+<section class="top" aria-labelledby="hero-title">
+  <div class="in intro">
     <div>
-      <span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-plane"/></svg>Securing commercial aircraft at Boeing</span>
-      <h1 id="hero-title">Hi, I'm Diego.<br /><span class="grad-text">I find the flaws before attackers do.</span></h1>
-      <p class="lead" data-typing>Product Security Engineer · Backup Team Lead</p>
-      <div class="btn-row">
-        <a class="btn btn-light" href="mailto:admin@diegoarivada.dev"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Hire me</a>
-        <a class="btn btn-ghost" href="resume.pdf"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg>Resume</a>
-        <a class="btn btn-ghost" href="#work"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>See my work</a>
-      </div>
-      <div class="hero-stats">
-        <div><strong>3+ yrs</strong><span>aircraft product security</span></div>
-        <div><strong>10</strong><span>threats modeled in EarDeck</span></div>
-        <div><strong>4</strong><span>live attacks you can run here</span></div>
-      </div>
+      <h1 id="hero-title">I build full stack software and think like the person attacking it.</h1>
+      <p>Hi, I'm Diego, a product security engineer in aerospace. At work I look for what could go wrong on airplanes. On my own time I build the whole thing, front to back: the interface, the backend, and the server it runs on.</p>
+      <div class="btn-row"><a class="btn btn-light" href="resume.pdf">Resume</a><a class="btn btn-ghost" href="#contact">Email me</a></div>
     </div>
-    <div class="portrait">
-      <picture>
-        <source type="image/avif" srcset="assets/img/profile-320.avif 320w, assets/img/profile-640.avif 640w" sizes="(max-width: 960px) 220px, 340px" />
-        <source type="image/webp" srcset="assets/img/profile-320.webp 320w, assets/img/profile-640.webp 640w" sizes="(max-width: 960px) 220px, 340px" />
-        <img src="assets/img/profile-640.jpg" srcset="assets/img/profile-320.jpg 320w, assets/img/profile-640.jpg 640w" sizes="(max-width: 960px) 220px, 340px" width="640" height="640" alt="Diego Rivada" fetchpriority="high" decoding="async" />
-      </picture>
+    <picture><source type="image/avif" srcset="assets/img/profile-640.avif" /><img src="assets/img/profile-640.jpg" width="640" height="640" alt="Diego Rivada" fetchpriority="high" /></picture>
+  </div>
+  <div class="in">
+    <div class="stage" id="lab">
+      <div class="stage-top">
+        <h2>Don't take my word for it. Attack this page.</h2>
+        <button class="btn btn-red" type="button" data-lab-run>Run 4 real attacks</button>
+      </div>
+      <ul class="lanes">
+        <li><span>Inject a script</span><i class="track"><b></b></i><em data-status>Ready</em></li>
+        <li><span>Load an outside script</span><i class="track"><b></b></i><em data-status>Ready</em></li>
+        <li><span>Run text as code</span><i class="track"><b></b></i><em data-status>Ready</em></li>
+        <li><span>Send data out</span><i class="track"><b></b></i><em data-status>Ready</em></li>
+      </ul>
+      <p class="score" data-lab-summary aria-live="polite">Safe to press. It only tests this page. The white line is the site's security policy, and your browser decides what gets past it.</p>
     </div>
   </div>
 </section>
 
-<div class="wrap">
-  <section class="block" id="about" aria-labelledby="about-title">
-    <div class="block-head"><div><span class="kicker">About</span><h2 id="about-title">A little about me</h2></div></div>
-    <div class="about">
-      <div class="about-text">
-        <p class="about-lead">I'm Diego Rivada, a Product Security Engineer and Backup Team Lead at The Boeing Company in Seattle, with 3+ years securing commercial aircraft systems. I lead security assessments, vulnerability management, and airline customer support to meet FAA and EASA airworthiness and cybersecurity requirements.</p>
-        <p>I'm currently pursuing my Master's in Systems Architecting and Engineering at USC, deepening my understanding of complex systems and exploring how AI can make engineering more efficient. I'm especially interested in using AI to build next-generation cybersecurity tools, particularly for fighting malware in smarter, more adaptive ways.</p>
-        <p>Beyond the technical work, I serve as our Backup Team Lead: helping set priorities, stepping in when our lead is away, mentoring and onboarding new engineers, and bridging engineering, compliance, and customer stakeholders to build secure, resilient systems.</p>
+<section class="facts" aria-label="Quick facts">
+  <dl class="in">
+    <div><dt>Now</dt><dd>Product Security Engineer and Backup Team Lead, aerospace</dd></div>
+    <div><dt>In security since</dt><dd>February 2023</dd></div>
+    <div><dt>School</dt><dd>M.S. Systems Architecting and Engineering, USC (expected 2028)<br />B.S. Computer Engineering, FIU (2022)</dd></div>
+    <div><dt>Builds with</dt><dd>Rust, Python, JavaScript, React, Cloudflare Workers, Docker</dd></div>
+    <div><dt>Standards</dt><dd><span class="nb">DO-326B,</span> <span class="nb">DO-356B,</span> <span class="nb">DO-178</span></dd></div>
+  </dl>
+</section>
+
+<div class="in">
+
+  <section class="job" id="experience" aria-labelledby="job-title">
+    <h2 id="job-title">The day job</h2>
+    <div>
+      <p>I check aircraft systems against FAA and EASA security rules, help fix what turns up, and train new engineers. I also build AI tools so the team spends less time on repetitive tasks.</p>
+      <p>The details stay at work. My <a href="resume.pdf">resume</a> has the full history, and everything below is mine to show you.</p>
+    </div>
+  </section>
+
+  <section class="system" id="system" aria-labelledby="sys-title">
+    <div class="sys-head">
+      <h2 id="sys-title">The robot in my header is a full stack app</h2>
+      <p>It shows whether the AI server at my house is awake. It's a small feature, but it goes from my house to your screen, and every step assumes the one before it could be lying. <a href="homelab-case-study.html">See the rest of the setup</a></p>
+    </div>
+    <ol class="flow">
+      <li><strong>Home server</strong><span>Python</span><p>Signs a status message and sends it out every 5 minutes.</p></li>
+      <li><strong>API</strong><span>Cloudflare Worker</span><p>Checks the signature, the time, and the order.</p></li>
+      <li><strong>Storage</strong><span>Cloudflare KV</span><p>Keeps only the latest message, and only the fields I allow.</p></li>
+      <li><strong>This page</strong><span>JavaScript, no framework</span><p>Reads it as plain text and wakes the robot up.</p></li>
+    </ol>
+    <div class="fool">
+      <div class="moves">
+        <h3>Try to fool the API</h3>
+        <p>This is the real Worker code, running in your browser with a throwaway key.</p>
+        <button type="button" data-send="good">Send a real message</button>
+        <button type="button" data-send="tamper">Change it on the way</button>
+        <button type="button" data-send="replay">Send an old one again</button>
+        <button type="button" data-send="key">Sign it with the wrong key</button>
+        <button type="button" data-send="late">Send it 10 minutes late</button>
       </div>
-      <dl class="facts">
-        <div><dt>Role</dt><dd>Product Security Engineer II and Backup Team Lead, The Boeing Company</dd></div>
-        <div><dt>Based in</dt><dd>Seattle, WA</dd></div>
-        <div><dt>Education</dt><dd><strong>M.S. Systems Architecting and Engineering</strong>, University of Southern California (expected December 2028)</dd><dd><strong>B.S. Computer Engineering</strong>, Cybersecurity concentration, Florida International University (2022)</dd></div>
-        <div><dt>Certifications</dt><dd>Effective Prompt Engineering with Chat AI</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="block" id="experience" aria-labelledby="exp-title">
-    <div class="block-head">
-      <div><span class="kicker">Experience</span><h2 id="exp-title">Where I've been</h2></div>
-      <a class="btn btn-outline" href="resume.pdf" download><svg class="i" aria-hidden="true"><use href="#i-download"/></svg>Download resume</a>
-    </div>
-    <div class="timeline">
-      <article class="t-item now card">
-        <h3>Product Security Engineer II · Backup Team Lead</h3>
-        <div class="t-meta"><strong>The Boeing Company</strong><span>Seattle, WA</span><span>August 2026 – Present</span></div>
-        <ul>
-          <li>Support the Team Lead with day-to-day coordination, task prioritization, and Agile delivery tracking, and take over lead responsibilities when the primary lead is unavailable.</li>
-          <li>Lead security assessments of aircraft systems for FAA and EASA cybersecurity and airworthiness compliance.</li>
-          <li>Direct Nessus and Nmap vulnerability scanning, triage findings, and drive remediation of critical exposures.</li>
-          <li>Build agentic workflows and AI tools that automate repetitive security tasks and improve team efficiency.</li>
-          <li>Mentor and onboard new engineers, building training practices and an inclusive team culture.</li>
-        </ul>
-      </article>
-      <article class="t-item card">
-        <h3>Product Security Engineer II</h3>
-        <div class="t-meta"><strong>The Boeing Company</strong><span>Seattle, WA</span><span>June 2025 – August 2026</span></div>
-        <ul>
-          <li>Conducted security assessments of aircraft systems to ensure FAA and EASA regulatory compliance.</li>
-          <li>Executed in-depth vulnerability scans with Nessus and Nmap and remediated critical exposures.</li>
-          <li>Processed airline Service Requests, performing log analysis and archive reviews for continued airworthiness.</li>
-          <li>Mentored new engineers and drove inclusion efforts during onboarding and team integration.</li>
-          <li>Managed Certificate Signing Requests (CSRs) and SSL/TLS configurations for Flask-based web applications.</li>
-        </ul>
-      </article>
-      <article class="t-item card">
-        <h3>Product Security Engineer</h3>
-        <div class="t-meta"><strong>The Boeing Company</strong><span>Seattle, WA</span><span>February 2023 – June 2025</span></div>
-        <ul>
-          <li>Performed security assessments of aircraft systems to ensure FAA and EASA regulatory compliance.</li>
-          <li>Executed vulnerability scans with Nessus and Nmap and documented findings for remediation.</li>
-          <li>Analyzed logs and archived data to resolve airline Service Requests.</li>
-        </ul>
-      </article>
-      <article class="t-item card">
-        <h3>Operations Manager</h3>
-        <div class="t-meta"><strong>My Little World</strong><span>Miami, FL</span><span>May 2021 – January 2023</span></div>
-        <ul>
-          <li>Managed business and IT operations, improving efficiency through workflow digitization.</li>
-          <li>Coordinated technical and administrative teams to speed cross-functional decisions.</li>
-        </ul>
-      </article>
-    </div>
-  </section>
-
-  <section class="block" id="work" aria-labelledby="work-title">
-    <div class="block-head">
-      <div><span class="kicker">What I build</span><h2 id="work-title">Projects and experiments</h2><p>Things I made because I wanted them to exist.</p></div>
-      <a class="btn btn-outline" href="coding.html"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg>All projects</a>
-    </div>
-    <div class="bento">
-      <article class="card lift span-4 tile-ultrobot">
-        <div>
-          <span class="status-pill plain dot-only" role="img" aria-label="UltroLab Server status"><span class="pill-dot if-awake" aria-hidden="true"></span><span class="pill-zz if-asleep" aria-hidden="true"></span></span>
-          <h3>UltroBot: my private AI workspace</h3>
-          <p class="desc if-asleep">It's napping right now because the UltroLab Server is powered down. You can still see what it does while it sleeps.</p>
-          <p class="desc if-awake">It's awake. Chat, file making, coding agents, and a video studio, all running on my own hardware.</p>
-          <div class="tag-row"><span class="tag">Python</span><span class="tag">Local AI</span><span class="tag">Discord</span><span class="tag">Passkeys</span></div>
-          <a class="more" href="agents.html">Meet UltroBot<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </div>
-        <div class="bot-wrap"><!-- build:bot -->
-<svg class="bot" viewBox="0 0 200 180" aria-hidden="true" focusable="false"><g class="body-g"><line class="stem" x1="100" y1="40" x2="100" y2="20"/><circle class="bulb" cx="100" cy="15" r="8"/><rect class="ear" x="16" y="78" width="16" height="32" rx="7"/><rect class="ear" x="168" y="78" width="16" height="32" rx="7"/><rect class="head" x="30" y="38" width="140" height="112" rx="34"/><rect class="visor" x="48" y="62" width="104" height="56" rx="24"/><g class="eyes"><ellipse class="eye" cx="78" cy="90" rx="9" ry="11"/><ellipse class="eye" cx="122" cy="90" rx="9" ry="11"/></g><path class="lid" d="M68 90 Q78 99 88 90"/><path class="lid" d="M112 90 Q122 99 132 90"/><path class="mouth" d="M88 132 Q100 140 112 132"/></g><text class="zz z1" x="150" y="44" font-size="18">z</text><text class="zz z2" x="150" y="44" font-size="24">z</text><text class="zz z3" x="150" y="44" font-size="30">Z</text></svg>
-<!-- /build:bot --></div>
-      </article>
-      <article class="card lift span-2">
-        <span class="ico red"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span>
-        <h3>Security lab</h3>
-        <p>The standards I work with, a threat model you can click through, and four attacks you can run against this site.</p>
-        <a class="more" href="security.html">Try to break it<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      </article>
-      <article class="card lift span-3">
-        <img class="app-logo" src="assets/img/logos/eardeck.svg" width="52" height="52" alt="" loading="lazy" decoding="async" />
-        <h3>EarDeck</h3>
-        <p>A threat-modeled AirPods tray app for Windows, built in Rust. No admin rights, no drivers, no data sent anywhere. Now on the Microsoft Store.</p>
-        <div class="links-row">
-          <a class="more" href="https://apps.microsoft.com/detail/9PDFKDK74B6R" target="_blank" rel="noopener noreferrer">Get it from the Microsoft Store<svg class="i" aria-hidden="true"><use href="#i-external"/></svg></a>
-          <a class="more" href="security.html#eardeck">Threat model<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </div>
-      </article>
-      <article class="card lift span-3">
-        <img class="app-logo" src="assets/img/logos/updateall-128.webp" width="52" height="52" alt="" loading="lazy" decoding="async" />
-        <h3>UpdateAll</h3>
-        <p>Update everything on your PC from one window: Windows, winget apps, npm and pip packages, and drivers. Version 1.0 is now on the Microsoft Store.</p>
-        <a class="more" href="https://apps.microsoft.com/detail/9NJ2N5J1Q4DP" target="_blank" rel="noopener noreferrer">Get it from the Microsoft Store<svg class="i" aria-hidden="true"><use href="#i-external"/></svg></a>
-      </article>
-      <article class="card lift span-3">
-        <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-server"/></svg></span>
-        <h3>Smart home and homelab</h3>
-        <p>Proxmox and a UniFi network running Home Assistant, TrueNAS, and UltroBot, with IoT on its own VLAN and remote access that opens no ports.</p>
-        <a class="more" href="homelab-case-study.html">Read the case study<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      </article>
-      <article class="card lift span-3">
-        <img class="app-logo" src="assets/img/logos/local-video-studio.svg" width="52" height="52" alt="" loading="lazy" decoding="async" />
-        <h3>Local Video Studio</h3>
-        <p>Type a topic and get a narrated YouTube video draft back. Free, open source, and it runs on your own PC.</p>
-        <a class="more" href="https://github.com/diegoarivada/local-video-studio" target="_blank" rel="noopener noreferrer">Get it on GitHub<svg class="i" aria-hidden="true"><use href="#i-external"/></svg></a>
-      </article>
-    </div>
-  </section>
-
-  <section class="block" id="skills" aria-labelledby="skills-title">
-    <div class="block-head"><div><span class="kicker">Skills</span><h2 id="skills-title">What I work with</h2><p>Primary areas: aircraft product security, vulnerability management, embedded systems security, and team leadership.</p></div></div>
-    <div class="skill-list">
-      <div class="skill-row"><h3><span class="ico sm red"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span>Security</h3><ul class="chips chips-inline"><li>Product Security</li><li>Vulnerability Assessment &amp; Management</li><li>Penetration Testing</li><li>Threat Analysis</li><li>Log Analysis</li><li>Digital Forensics</li><li>Reverse Engineering</li><li>PKI</li><li>SSL/TLS</li><li>Certificate Management</li></ul></div>
-      <div class="skill-row"><h3><span class="ico sm"><svg class="i" aria-hidden="true"><use href="#i-plane"/></svg></span>Aviation and compliance</h3><ul class="chips chips-inline"><li>DO-326B</li><li>DO-356B</li><li>DO-178</li><li>FAA</li><li>EASA</li><li>Aircraft Cybersecurity</li><li>Continued Airworthiness</li><li>Embedded Systems Security</li></ul></div>
-      <div class="skill-row"><h3><span class="ico sm green"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></span>Leadership</h3><ul class="chips chips-inline"><li>Team Leadership</li><li>Technical Mentoring</li><li>Onboarding</li><li>Cross-Functional Collaboration</li><li>Stakeholder Communication</li><li>Agile/Scrum</li><li>JIRA</li></ul></div>
-      <div class="skill-row"><h3><span class="ico sm"><svg class="i" aria-hidden="true"><use href="#i-terminal"/></svg></span>Tools and languages</h3><ul class="chips chips-inline"><li>Nessus</li><li>Nmap</li><li>Wireshark</li><li>Kali Linux</li><li>Docker</li><li>Generative AI</li><li>Prompt Engineering</li><li>Python</li><li>C</li><li>C++</li></ul></div>
-      <div class="skill-row"><h3><span class="ico sm red"><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg></span>Networking</h3><ul class="chips chips-inline"><li>VLANs</li><li>WAN</li><li>TCP/IP</li><li>Infrastructure Management</li></ul></div>
-      <div class="skill-row"><h3><span class="ico sm green"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg></span>Interests</h3><p class="skill-note">The blend of security and technology, and how systems engineering meets innovation. Traveling and new perspectives fuel my creativity and curiosity.</p></div>
-    </div>
-    <blockquote class="quote">"Learn from yesterday, live for today, hope for tomorrow. The important thing is not to stop questioning."<cite>Albert Einstein</cite></blockquote>
-  </section>
-
-  <section class="block" id="resume" aria-labelledby="resume-title">
-    <div class="card">
-      <div class="block-head">
-        <div><span class="kicker">Resume</span><h2 id="resume-title">The one-page version</h2><p>Preview it here or download the PDF.</p></div>
-        <div class="btn-row">
-          <button class="btn btn-outline" type="button" data-resume-toggle aria-expanded="false" aria-controls="resume-frame"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg> Preview resume</button>
-          <a class="btn btn-solid" href="resume.pdf" download><svg class="i" aria-hidden="true"><use href="#i-download"/></svg>Download PDF</a>
-        </div>
+      <div class="wire">
+        <pre data-req tabindex="0" aria-label="Request"></pre>
+        <p class="reply"><b data-code></b> <code data-res></code></p>
+        <p data-why aria-live="polite"></p>
       </div>
-      <div class="resume-frame" id="resume-frame" hidden></div>
+    </div>
+    <div class="trade">
+      <table>
+        <caption>Choices I made, and what they cost</caption>
+        <thead><tr><th scope="col">Choice</th><th scope="col">Why</th><th scope="col">What I gave up</th></tr></thead>
+        <tbody>
+          <tr><td>My house sends status out. The site never asks for it.</td><td>No open ports at home.</td><td>The robot can be a few minutes behind.</td></tr>
+          <tr><td>Store one message, not a history.</td><td>Nothing piles up, and there's less to leak.</td><td>No uptime chart.</td></tr>
+          <tr><td>No framework on this site.</td><td>A strict security policy, and less code to patch.</td><td>I write more of it myself.</td></tr>
+        </tbody>
+      </table>
+      <div class="gate">
+        <h3>Every change runs through</h3>
+        <ul><li>13 tests on the Worker</li><li>CodeQL code scan</li><li>ZAP scan of the running site</li><li>Secret scan of the full history</li><li>A check for inline scripts and styles</li><li>A check for GPS data in photos</li></ul>
+        <p><a href="https://github.com/diegoarivada/diegoarivada.github.io/blob/main/worker/src/index.js">Read the Worker code</a><br /><a href="https://github.com/diegoarivada/diegoarivada.github.io/actions">See the checks run</a></p>
+      </div>
     </div>
   </section>
 
-  <section class="block" id="contact" aria-labelledby="contact-title">
-    <div class="contact">
-      <div>
-        <span class="kicker">Contact</span>
-        <h2 id="contact-title">Let's talk</h2>
-        <p class="muted">Questions about a role, a project, or an UltroBot invite? Send me a note.</p>
-        <div class="socials">
-          <a href="https://www.linkedin.com/in/diego-rivada/" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
-          <a href="https://github.com/diegoarivada" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-branch"/></svg>GitHub</a>
-          <a href="https://www.youtube.com/@diegoarivada" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg>YouTube</a>
-          <a href="https://www.instagram.com/officialdiegor/" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>Instagram</a>
-          <a href="https://linktr.ee/diegoarivada" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg>Linktree</a>
-          <a href="mailto:admin@diegoarivada.dev"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
-        </div>
-      </div>
-      <form class="card contact-form" action="https://formspree.io/f/xgopawlq" method="POST" aria-label="Contact form">
-        <label for="cf-name">Name</label>
-        <input id="cf-name" type="text" name="name" autocomplete="name" required />
-        <label for="cf-email">Email</label>
-        <input id="cf-email" type="email" name="email" autocomplete="email" required />
-        <label for="cf-message">Message</label>
-        <textarea id="cf-message" name="message" rows="5" required></textarea>
-        <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
-        <input type="hidden" name="_subject" value="Website contact form" />
-        <input type="hidden" name="_next" value="https://diegoarivada.dev/thankyou.html" />
-        <button class="btn btn-solid" type="submit"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Send message</button>
-        <p class="form-note">Sent through Formspree so I can reply. See the <a href="privacy.html">privacy policy</a>.</p>
-        <p class="form-note" data-form-status aria-live="polite"></p>
-      </form>
+  <section class="bug" id="eardeck" aria-labelledby="bug-title">
+    <div class="bug-head">
+      <h2 id="bug-title">Can you fix this bug?</h2>
+      <p>My AirPods app, <a href="eardeck.html">EarDeck</a>, kept losing the battery level while the AirPods were being worn. It ignores weak Bluetooth signals so far-away devices stay out, and I had set that cutoff wrong. Drag it and find a spot that works.</p>
     </div>
+    <div class="demo">
+      <div class="plot">
+        <div class="area">
+          <div class="band worn"><b></b><span>Your AirPods</span></div>
+          <div class="band far"><b></b><span>Far away</span></div>
+          <div class="cutline" aria-hidden="true"></div>
+        </div>
+        <label class="sr" for="cutoff">Signal cutoff in dBm</label>
+        <input id="cutoff" type="range" min="62" max="94" step="1" value="75" />
+        <div class="ends" aria-hidden="true"><span>Only strong signals</span><span>Everything</span></div>
+      </div>
+      <div class="readout">
+        <p class="num"><output for="cutoff" data-cut>-75 dBm</output></p>
+        <dl>
+          <div><dt>Your battery</dt><dd data-battery></dd></div>
+          <div><dt>Far-away devices</dt><dd data-far></dd></div>
+        </dl>
+        <p class="verdict" data-verdict aria-live="polite"></p>
+        <button class="btn btn-blue" type="button" data-fix>Show me your fix</button>
+      </div>
+    </div>
+    <div class="after">
+      <p>Worn AirPods measured from -66 to -77 dBm, and far-away traffic sat around -90. I moved the cutoff from -75 to -85, then threw 27.7 million random inputs at the part that reads Bluetooth. No crashes.</p>
+      <p>The same release fixed a worse one: before you paired anything, a stranger's AirPods could show up as yours. <a href="security.html#eardeck">See all 10 threats I planned for</a></p>
+    </div>
+  </section>
+
+  <section class="apps" id="work" aria-labelledby="apps-title">
+    <h2 id="apps-title">Four apps on the Microsoft Store</h2>
+    <p>EarDeck, Deskhold, and Glidebridge are written in Rust. UpdateAll is Python.</p>
+    <article class="wide">
+      <img src="assets/img/apps/eardeck-1-960.webp" srcset="assets/img/apps/eardeck-1-640.webp 640w, assets/img/apps/eardeck-1-960.webp 960w, assets/img/apps/eardeck-1.webp 1920w" sizes="(max-width: 960px) 100vw, 700px" decoding="async" width="1920" height="1080" alt="EarDeck showing AirPods battery next to the Windows clock" loading="lazy" />
+      <div><h3>EarDeck</h3><p>AirPods battery, one-click connect, and automatic pause on Windows. No drivers, no admin rights, and it never goes online.</p><p><a href="https://apps.microsoft.com/detail/9PDFKDK74B6R">EarDeck on the Store</a></p></div>
+    </article>
+    <div class="trio">
+      <article><img src="assets/img/apps/updateall-2-960.webp" srcset="assets/img/apps/updateall-2-640.webp 640w, assets/img/apps/updateall-2-960.webp 960w, assets/img/apps/updateall-2.webp 1920w" sizes="(max-width: 640px) 136px, 350px" decoding="async" width="1920" height="1080" alt="UpdateAll dashboard counting pending updates" loading="lazy" /><h3>UpdateAll</h3><p>Updates Windows, your apps, dev packages, and drivers from one window.</p><p><a href="https://apps.microsoft.com/detail/9NJ2N5J1Q4DP">UpdateAll on the Store</a></p></article>
+      <article><img src="assets/img/apps/deskhold-1-960.webp" srcset="assets/img/apps/deskhold-1-640.webp 640w, assets/img/apps/deskhold-1-960.webp 960w, assets/img/apps/deskhold-1.webp 1920w" sizes="(max-width: 640px) 136px, 350px" decoding="async" width="1920" height="1080" alt="Deskhold with 7 saved windows across 2 displays" loading="lazy" /><h3>Deskhold</h3><p>Puts your windows back after sleep, docking, or a monitor change.</p><p><a href="https://apps.microsoft.com/detail/9NRSVC0061CH">Deskhold on the Store</a></p></article>
+      <article><img src="assets/img/apps/glidebridge-1-960.webp" srcset="assets/img/apps/glidebridge-1-640.webp 640w, assets/img/apps/glidebridge-1-960.webp 960w, assets/img/apps/glidebridge-1.webp 1920w" sizes="(max-width: 640px) 136px, 350px" decoding="async" width="1920" height="1080" alt="Diagram of a cursor moving smoothly from a 4K screen to a 1440p screen" loading="lazy" /><h3>Glidebridge</h3><p>Moves your cursor smoothly between screens with different resolutions.</p><p><a href="https://apps.microsoft.com/detail/9P8NR5KJ0G7X">Glidebridge on the Store</a></p></article>
+    </div>
+  </section>
+
+  <section class="off" aria-labelledby="off-title">
+    <h2 id="off-title">Away from the desk</h2>
+    <div class="photos">
+      <figure><picture><source type="image/avif" srcset="assets/img/photos/photo4-640.avif 640w, assets/img/photos/photo4-1280.avif 1280w" sizes="(max-width: 640px) 40vw, 580px" /><img src="assets/img/photos/photo4-640.jpg" width="640" height="360" alt="Mountains in fall color" loading="lazy" decoding="async" /></picture><figcaption>Deep in the mountains</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="assets/img/photos/photo2-640.avif 640w, assets/img/photos/photo2-1280.avif 1280w" sizes="(max-width: 640px) 30vw, 250px" /><img src="assets/img/photos/photo2-640.jpg" width="640" height="853" alt="A beach in San Diego" loading="lazy" decoding="async" /></picture><figcaption>The perfect day in SD</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="assets/img/photos/photo7-640.avif 640w, assets/img/photos/photo7-1280.avif 1280w" sizes="(max-width: 640px) 30vw, 250px" /><img src="assets/img/photos/photo7-640.jpg" width="640" height="853" alt="A gray tabby kitten on a pillow" loading="lazy" decoding="async" /></picture><figcaption>Crazy little rat</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="mail" id="contact" aria-labelledby="mail-title">
+    <div>
+      <h2 id="mail-title">Hiring? Email me.</h2>
+      <p><a class="big" href="mailto:admin@diegoarivada.dev">admin@diegoarivada.dev</a></p>
+      <p>Questions about an app, or a security problem you found on this site, go to the same place.</p>
+      <p>Got a message that says it's from me and something feels off? Ask me here first.</p>
+      <div class="btn-row"><a class="btn btn-blue" href="resume.pdf">Resume</a><a class="btn btn-outline" href="https://www.linkedin.com/in/diego-rivada/">LinkedIn</a><a class="btn btn-outline" href="https://github.com/diegoarivada">GitHub</a></div>
+    </div>
+    <form class="contact-form" action="https://formspree.io/f/xgopawlq" method="POST" aria-label="Contact form">
+      <label for="cf-name">Name</label>
+      <input id="cf-name" type="text" name="name" autocomplete="name" required />
+      <label for="cf-email">Email</label>
+      <input id="cf-email" type="email" name="email" autocomplete="email" required />
+      <label for="cf-message">Message</label>
+      <textarea id="cf-message" name="message" rows="4" required></textarea>
+      <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <input type="hidden" name="_subject" value="Website contact form" />
+      <input type="hidden" name="_next" value="https://diegoarivada.dev/thankyou.html" />
+      <button class="btn btn-solid" type="submit">Send</button>
+      <p class="form-note">Sent through Formspree so I can reply. See the <a href="privacy.html">privacy policy</a>.</p>
+      <p class="form-note" data-form-status aria-live="polite"></p>
+    </form>
   </section>
 </div>
 </main>
@@ -338,7 +304,7 @@
         <a href="https://github.com/diegoarivada/diegoarivada.github.io" target="_blank" rel="noopener noreferrer">Source</a>
       </nav>
     </div>
-    <p class="foot-legal">&copy; 2026 Diego Rivada. Built by hand, hosted on GitHub Pages. Views are my own, not my employer's.</p>
+    <p class="foot-legal">&copy; 2026. Built and run by Diego Rivada, hosted on GitHub Pages. Views are my own, not my employer's.</p>
   </div>
 </footer>
 <!-- /build:footer -->

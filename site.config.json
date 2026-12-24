@@ -18,7 +18,7 @@
       "form-action": ["'none'"]
     },
     "pages": {
-      "index.html": { "connect-src": ["https://formspree.io"], "frame-src": ["'self'"], "form-action": ["https://formspree.io"] },
+      "index.html": { "connect-src": ["https://formspree.io"], "form-action": ["https://formspree.io"] },
       "youtube.html": { "frame-src": ["https://www.youtube-nocookie.com"] }
     }
   }
