@@ -22,13 +22,13 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/rubik-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="assets/css/tokens.css?v=61835f5eb9" />
-  <link rel="stylesheet" href="assets/css/site.css?v=7008799efe" />
-  <link rel="stylesheet" href="assets/css/home.css?v=5d75b904b5" />
+  <link rel="stylesheet" href="assets/css/site.css?v=22878fd468" />
+  <link rel="stylesheet" href="assets/css/home.css?v=1afe1bd84b" />
   <script src="assets/js/theme-init.js?v=411765ce08"></script>
-  <script src="assets/js/site.js?v=5f15086126" defer></script>
+  <script src="assets/js/site.js?v=fdcec24700" defer></script>
   <script src="assets/js/ultrobot-status.js?v=04b397d2b3" defer></script>
-  <script src="assets/js/home.js?v=6ba5d4cfc8" defer></script>
-  <script src="assets/js/status-demo.js?v=1ae44afa10" type="module"></script>
+  <script src="assets/js/home.js?v=09b5e61d32" defer></script>
+  <script src="assets/js/status-demo.js?v=80266d8bd6" type="module"></script>
 </head>
 <body>
 <!-- build:sprite -->
@@ -170,22 +170,24 @@
       </div>
       <div class="wire">
         <pre data-req tabindex="0" aria-label="Request"></pre>
-        <p class="reply"><b data-code></b> <code data-res></code></p>
-        <p data-why aria-live="polite"></p>
+        <div data-answer aria-atomic="true">
+          <p class="reply"><b data-code></b> <code data-res></code></p>
+          <p data-why></p>
+        </div>
       </div>
     </div>
     <div class="trade">
-      <table>
+      <table role="table">
         <caption>Choices I made, and what they cost</caption>
-        <thead><tr><th scope="col">Choice</th><th scope="col">Why</th><th scope="col">What I gave up</th></tr></thead>
-        <tbody>
-          <tr><td>My house sends status out. The site never asks for it.</td><td>No open ports at home.</td><td>The robot can be a few minutes behind.</td></tr>
-          <tr><td>Store one message, not a history.</td><td>Nothing piles up, and there's less to leak.</td><td>No uptime chart.</td></tr>
-          <tr><td>No framework on this site.</td><td>A strict security policy, and less code to patch.</td><td>I write more of it myself.</td></tr>
+        <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Choice</th><th scope="col" role="columnheader">Why</th><th scope="col" role="columnheader">What I gave up</th></tr></thead>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell">My house sends status out. The site never asks for it.</td><td role="cell">No open ports at home.</td><td role="cell">The robot can be a few minutes behind.</td></tr>
+          <tr role="row"><td role="cell">Store one message, not a history.</td><td role="cell">Nothing piles up, and there's less to leak.</td><td role="cell">No uptime chart.</td></tr>
+          <tr role="row"><td role="cell">No framework on this site.</td><td role="cell">A strict security policy, and less code to patch.</td><td role="cell">I write more of it myself.</td></tr>
         </tbody>
       </table>
       <div class="gate">
-        <h3>Every change runs through</h3>
+        <h3>Every pull request runs through</h3>
         <ul><li>13 tests on the Worker</li><li>CodeQL code scan</li><li>ZAP scan of the running site</li><li>Secret scan of the full history</li><li>A check for inline scripts and styles</li><li>A check for GPS data in photos</li></ul>
         <p><a href="https://github.com/diegoarivada/diegoarivada.github.io/blob/main/worker/src/index.js">Read the Worker code</a><br /><a href="https://github.com/diegoarivada/diegoarivada.github.io/actions">See the checks run</a></p>
       </div>
@@ -209,7 +211,7 @@
         <div class="ends" aria-hidden="true"><span>Only strong signals</span><span>Everything</span></div>
       </div>
       <div class="readout">
-        <p class="num"><output for="cutoff" data-cut>-75 dBm</output></p>
+        <p class="num"><output for="cutoff" aria-live="off" data-cut>-75 dBm</output></p>
         <dl>
           <div><dt>Your battery</dt><dd data-battery></dd></div>
           <div><dt>Far-away devices</dt><dd data-far></dd></div>

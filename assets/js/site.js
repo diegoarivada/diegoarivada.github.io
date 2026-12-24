@@ -68,7 +68,7 @@
 
   // ---------- Reveal on scroll ----------
   if (!reducedMotion && 'IntersectionObserver' in window) {
-    const targets = document.querySelectorAll('main .card, main .block-head, main .gallery figure, main .feature, main .skill-row, main .about');
+    const targets = document.querySelectorAll('main .card, main .block-head, main .gallery figure, main .feature');
     const io = new IntersectionObserver(entries => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {

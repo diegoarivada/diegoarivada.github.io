@@ -6,17 +6,23 @@
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const wait = ms => new Promise(r => setTimeout(r, ms));
   const script = set => { const s = document.createElement('script'); set(s); document.body.append(s); s.remove(); };
+  const outside = v => v.blockedURI.startsWith('https://example.com');
+  const isScript = v => v.effectiveDirective.startsWith('script-src');
+  // attack: what gets tried. match: is this violation ours? Each attack only counts its own.
   const probes = [
-    () => script(s => { s.textContent = 'window.cspProbeRan = true;'; }),
-    () => script(s => { s.src = 'https://example.com/probe.js'; }),
-    () => { try { (0, eval)('window.cspProbeRan = true;'); } catch { /* blocked */ } },
-    () => { fetch('https://example.com/probe?stolen=nothing', { mode: 'no-cors' }).catch(() => {}); },
+    { attack: () => script(s => { s.textContent = 'window.cspProbeRan = true;'; }), match: v => isScript(v) && v.blockedURI === 'inline' },
+    { attack: () => script(s => { s.src = 'https://example.com/probe.js'; }), match: v => isScript(v) && outside(v) },
+    { attack: () => { try { (0, eval)('window.cspProbeRan = true;'); } catch { /* blocked */ } }, match: v => isScript(v) && v.blockedURI !== 'inline' && !outside(v) },
+    { attack: () => { fetch('https://example.com/probe?stolen=nothing', { mode: 'no-cors' }).then(() => { window.cspProbeRan = true; }, () => {}); }, match: v => v.effectiveDirective === 'connect-src' && outside(v) },
   ];
-  const run = probe => new Promise(done => {
-    const hit = e => { clearTimeout(t); document.removeEventListener('securitypolicyviolation', hit); done(e); };
-    const t = setTimeout(() => { document.removeEventListener('securitypolicyviolation', hit); done(null); }, 1200);
+  // Resolves to the violation, or null if the browser never reported one.
+  const run = ({ attack, match }) => new Promise(done => {
+    const finish = v => { clearTimeout(t); document.removeEventListener('securitypolicyviolation', hit); done(v); };
+    const hit = e => { if (match(e)) finish(e); };
+    const t = setTimeout(() => finish(null), 2500);
     document.addEventListener('securitypolicyviolation', hit);
-    probe();
+    window.cspProbeRan = false;
+    attack();
   });
   btn.addEventListener('click', async () => {
     btn.disabled = true;
@@ -27,8 +33,9 @@
       lane.classList.add('go');
       const [v] = await Promise.all([run(probes[i]), wait(calm ? 0 : 560)]);
       if (v) blocked++;
-      lane.classList.add(v ? 'blocked' : 'passed');
-      lane.querySelector('em').textContent = v ? `Blocked by ${v.effectiveDirective}` : 'Got through';
+      const ran = !v && window.cspProbeRan;
+      lane.classList.add(v ? 'blocked' : ran ? 'passed' : 'unsure');
+      lane.querySelector('em').textContent = v ? `Blocked by ${v.effectiveDirective}` : ran ? 'Got through' : 'No answer';
     }
     summary.textContent = `${blocked} of ${lanes.length} blocked by your browser, using this site\u2019s own rules.`;
     summary.classList.add('done');
@@ -53,7 +60,7 @@
     input.setAttribute('aria-valuetext', `-${v} dBm`);
     set(q('[data-battery]'), worn === 1 ? '85%' : worn > 0 ? 'Drops to "--"' : '--', worn === 1 ? 'good' : 'bad');
     set(q('[data-far]'), far > 0 ? 'Getting in' : 'Ignored', far > 0 ? 'bad' : 'good');
-    q('[data-verdict]').textContent =
+    const verdict =
       v === 75 ? 'This is where I had it. Part of your own signal gets ignored.'
       : v === 85 ? 'This is where I moved it. Your AirPods always get through, with room to spare on both sides.'
       : far > 0 ? 'Too loose. Now it listens to devices that are nowhere near you.'
@@ -61,6 +68,8 @@
       : worn < 1 ? 'Too strict. The battery level still cuts out while you wear them.'
       : v < 80 ? 'It works, but barely. One bad angle and the battery cuts out again.'
       : 'That works. I picked -85.';
+    // Only touch the live region when the message changes, so screen readers don't repeat it on every step.
+    if (q('[data-verdict]').textContent !== verdict) q('[data-verdict]').textContent = verdict;
   };
   input.addEventListener('input', draw);
   q('[data-fix]').addEventListener('click', () => { input.value = 85; draw(); });
