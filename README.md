@@ -6,7 +6,7 @@ Source for [diegoarivada.dev](https://diegoarivada.dev), served by GitHub Pages.
 
 | Page | What's on it |
 |---|---|
-| `index.html` | About, projects, experience, skills, resume, contact form |
+| `index.html` | Live attack test, a demo of the status Worker, the EarDeck bug slider, apps, contact form |
 | `security.html` | Standards, the EarDeck threat model, and a live test that attacks this site |
 | `coding.html` | Projects and earlier builds |
 | `homelab.html`, `homelab-case-study.html` | Homelab overview and case study |
@@ -47,7 +47,7 @@ Then run `scripts\set-beat-secret.ps1` in the UltroBot repo. It creates the shar
 ├── assets/
 │   ├── css/tokens.css      # colors, radius, shadows (shared with the UltroBot dashboard)
 │   ├── css/site.css        # layout and components
-│   ├── js/                 # theme-init, site, ultrobot-status, security
+│   ├── js/                 # theme-init, site, home, status-demo (runs worker/src/index.js in the browser), ultrobot-status, security
 │   ├── img/                # optimized AVIF/WebP/JPEG (no EXIF), og.jpg
 │   └── fonts/              # self-hosted Rubik (SIL OFL)
 ├── worker/                 # Cloudflare Worker for UltroBot's live status

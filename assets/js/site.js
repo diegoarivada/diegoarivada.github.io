@@ -1,5 +1,5 @@
-// Shared page behavior for diegoarivada.dev: theme, menu, scroll effects, typing, contact form,
-// resume preview, and the photo lightbox. No inline code anywhere, so the CSP never needs 'unsafe-inline'.
+// Shared page behavior for diegoarivada.dev: theme, menu, scroll effects, contact form,
+// and the photo lightbox. No inline code anywhere, so the CSP never needs 'unsafe-inline'.
 (function () {
   'use strict';
 
@@ -68,7 +68,7 @@
 
   // ---------- Reveal on scroll ----------
   if (!reducedMotion && 'IntersectionObserver' in window) {
-    const targets = document.querySelectorAll('main .card, main .block-head, main .gallery figure, main .feature, main .skill-row, main .about');
+    const targets = document.querySelectorAll('main .card, main .block-head, main .gallery figure, main .feature');
     const io = new IntersectionObserver(entries => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -83,37 +83,6 @@
         io.observe(t);
       }
     });
-  }
-
-  // ---------- Typing effect ----------
-  const typingEl = document.querySelector('[data-typing]');
-  if (typingEl && !reducedMotion) {
-    const roles = [
-      'Product Security Engineer · Backup Team Lead',
-      'Securing aircraft systems at Boeing',
-      'Systems Architecting at USC',
-      'Vulnerability management and threat modeling',
-    ];
-    const text = document.createElement('span');
-    const cursor = document.createElement('span');
-    cursor.className = 'typing-cursor';
-    cursor.setAttribute('aria-hidden', 'true');
-    text.textContent = roles[0];
-    typingEl.textContent = '';
-    typingEl.append(text, cursor);
-    let role = 0, chars = roles[0].length, deleting = true;
-    const step = () => {
-      const current = roles[role];
-      if (!deleting) {
-        text.textContent = current.slice(0, ++chars);
-        if (chars >= current.length) { deleting = true; return setTimeout(step, 2200); }
-        return setTimeout(step, 65);
-      }
-      text.textContent = current.slice(0, --chars);
-      if (chars <= 0) { deleting = false; role = (role + 1) % roles.length; return setTimeout(step, 350); }
-      setTimeout(step, 35);
-    };
-    setTimeout(step, 2800);
   }
 
   // ---------- Contact form ----------
@@ -160,24 +129,6 @@
       }
       btn.disabled = false;
       btn.innerHTML = label;
-    });
-  }
-
-  // ---------- Resume preview (loads the PDF only when asked) ----------
-  const resumeBtn = document.querySelector('[data-resume-toggle]');
-  const resumeFrame = document.getElementById('resume-frame');
-  if (resumeBtn && resumeFrame) {
-    resumeBtn.addEventListener('click', () => {
-      if (!resumeFrame.querySelector('iframe')) {
-        const iframe = document.createElement('iframe');
-        iframe.src = 'resume.pdf';
-        iframe.title = 'Resume preview';
-        resumeFrame.append(iframe);
-      }
-      const show = resumeFrame.hidden;
-      resumeFrame.hidden = !show;
-      resumeBtn.setAttribute('aria-expanded', String(show));
-      resumeBtn.lastChild.textContent = show ? ' Hide preview' : ' Preview resume';
     });
   }
 

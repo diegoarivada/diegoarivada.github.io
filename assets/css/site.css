@@ -150,11 +150,6 @@ code { font-family: var(--mono); font-size: .9em; }
 .grad-text { background: linear-gradient(90deg, #9cc7ff, #ffb3ba); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .lead { font-size: var(--fs-lead); max-width: 36rem; color: rgba(255, 255, 255, .86); margin: 0 0 1.6rem; }
 .page-hero .lead { margin-bottom: 0; }
-.typing-cursor {
-  display: inline-block; width: 2px; height: 1em; margin-left: 2px; vertical-align: text-bottom;
-  background: rgba(255, 255, 255, .9); border-radius: 1px; animation: blink .85s step-end infinite;
-}
-@keyframes blink { 50% { opacity: 0; } }
 
 .portrait {
   justify-self: center; width: min(340px, 80vw); aspect-ratio: 1; border-radius: 32px; padding: 6px;
@@ -239,11 +234,6 @@ a.card { display: block; } /* a link card outside a grid is inline, which breaks
 .chips { display: flex; flex-wrap: wrap; gap: .4rem; margin: .8rem 0 0; padding: 0; list-style: none; }
 .chips li, .chips span { font-size: var(--fs-sm); padding: .3rem .65rem; border-radius: 8px; background: var(--bg); border: 1px solid var(--line); }
 
-/* Resume preview */
-.resume-frame { margin-top: 1rem; border-radius: var(--radius-sm); overflow: hidden; border: 1px solid var(--line); }
-.resume-frame iframe { display: block; width: 100%; height: 620px; border: 0; }
-.resume-frame[hidden] { display: none; }
-
 /* Quote */
 .quote { margin: 0; padding: 1.4rem 1.6rem; border-radius: var(--radius); background: var(--tint); border-left: 4px solid var(--red); font-style: italic; }
 .quote cite { display: block; margin-top: .5rem; font-style: normal; font-weight: 600; font-size: var(--fs-ui); color: var(--muted); }
@@ -287,11 +277,7 @@ a.card { display: block; } /* a link card outside a grid is inline, which breaks
   .foot-col a { padding: .55rem 0; }
 }
 
-/* About: text with a facts rail (home) */
-.about { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: start; }
-.about-text { max-width: 40rem; }
-.about-text p { color: var(--muted); }
-.about-text .about-lead { font-size: var(--fs-lead); color: var(--text); }
+/* Facts rail */
 .facts { margin: 0; border-top: 1px solid var(--line); }
 .facts > div { padding: 1rem 0; border-bottom: 1px solid var(--line); }
 .facts dt { font-size: var(--fs-xs); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: .3rem; }
@@ -299,12 +285,6 @@ a.card { display: block; } /* a link card outside a grid is inline, which breaks
 .facts dd + dd { margin-top: .5rem; }
 .facts strong { font-weight: 600; }
 
-/* Skills: one hairline row per area (home) */
-.skill-list { border-top: 1px solid var(--line); }
-.skill-row { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 1rem 2rem; align-items: start; padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
-.skill-row h3 { display: flex; align-items: center; gap: .75rem; font-size: var(--fs-md); font-weight: 600; margin: 0; }
-.skill-row .chips { margin: 0; padding-top: .35rem; }
-.skill-note { margin: 0; padding-top: .45rem; color: var(--muted); max-width: 40rem; }
 .ico.sm { width: 36px; height: 36px; border-radius: 10px; flex: none; }
 .ico.sm .i { width: 18px; height: 18px; }
 
@@ -314,7 +294,6 @@ a.card { display: block; } /* a link card outside a grid is inline, which breaks
 .feature h3 { font-size: var(--fs-h3); margin: .9rem 0 .35rem; }
 .feature p { margin: 0; color: var(--muted); font-size: var(--fs-ui); }
 @media (max-width: 960px) {
-  .about, .skill-row { grid-template-columns: minmax(0, 1fr); }
   .feature-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 560px) { .feature-list { grid-template-columns: minmax(0, 1fr); } }
@@ -606,7 +585,6 @@ html.nap-locked, html.nap-locked body { overflow: hidden; overscroll-behavior: n
   .zone-btn { padding: .5rem .6rem; }
   .feed li { grid-template-columns: auto minmax(0, 1fr); }
   .feed time { grid-column: 2; }
-  .resume-frame iframe { height: 480px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
