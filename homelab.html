@@ -19,8 +19,8 @@
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/rubik-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="assets/css/tokens.css?v=61835f5eb9" />
-  <link rel="stylesheet" href="assets/css/site.css?v=22878fd468" />
+  <link rel="stylesheet" href="assets/css/tokens.css?v=07747c3826" />
+  <link rel="stylesheet" href="assets/css/site.css?v=7f944208e8" />
   <script src="assets/js/theme-init.js?v=411765ce08"></script>
   <script src="assets/js/site.js?v=fdcec24700" defer></script>
   <script src="assets/js/ultrobot-status.js?v=04b397d2b3" defer></script>
@@ -97,9 +97,7 @@
 <main id="maincontent">
 
 <section class="page-hero" aria-labelledby="page-title">
-  <span class="orb orb-blue" aria-hidden="true"></span><span class="orb orb-red" aria-hidden="true"></span>
   <div class="inner">
-    <span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-server"/></svg>Homelab</span>
     <h1 id="page-title">My homelab</h1>
     <p class="lead">A segmented home network, a Proxmox host, Home Assistant, and an AI server that sleeps until it's needed.</p>
   </div>
@@ -108,13 +106,12 @@
 <div class="wrap">
   <section class="block" aria-labelledby="overview">
     <div class="grid-3">
-      <div class="card span-2-wide">
-        <span class="kicker">Overview</span>
-        <h2 id="overview">A digital playground</h2>
+      <div class="card open span-2-wide">
+        <h2 id="overview">What it's for</h2>
         <p class="muted">My homelab is where I practice what I do for a living: segment the network, lock down remote access, and automate everything I can. It runs my smart home, my storage and backups, a Discord command center for alerts, and UltroBot, my self-hosted AI agent platform.</p>
         <a class="more" href="homelab-case-study.html">Read the case study<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
-      <a class="card" href="agents.html">
+      <a class="card open" href="agents.html">
         <span class="status-pill plain dot-only" role="img" aria-label="UltroLab Server status"><span class="pill-dot if-awake" aria-hidden="true"></span><span class="pill-zz if-asleep" aria-hidden="true"></span></span>
         <h3>UltroLab Server</h3>
         <p>Does UltroBot's heavy AI work. It naps after 30 quiet minutes, and an always-on control server wakes it through Home Assistant the moment there's work.</p>
@@ -124,49 +121,47 @@
   </section>
 
   <section class="block" aria-labelledby="network">
-    <div class="block-head"><div><span class="kicker">Infrastructure</span><h2 id="network">Network and servers</h2></div></div>
-    <div class="grid-3">
-      <div class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-wifi"/></svg></span><h3>UniFi Dream Machine Pro</h3><p>Routing, Wi-Fi, and firewall. IoT devices live on their own isolated VLAN, and every cross-network rule is a single, named allow.</p></div>
-      <div class="card"><span class="ico green"><svg class="i" aria-hidden="true"><use href="#i-server"/></svg></span><h3>Proxmox VE</h3><p>Hypervisor for Home Assistant, TrueNAS, and the always-on UltroBot control server. My VMs back up to TrueNAS every Sunday.</p></div>
-      <div class="card"><span class="ico red"><svg class="i" aria-hidden="true"><use href="#i-database"/></svg></span><h3>TrueNAS</h3><p>Network storage for media and snapshots. It holds the weekly Proxmox backups and UltroBot's nightly backups, on a share that can add files but never delete them.</p></div>
-      <div class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg></span><h3>Tailscale</h3><p>WireGuard-based mesh VPN. Proxmox acts as a subnet router, so I can reach the whole lab from anywhere without opening a single port.</p></div>
-      <div class="card"><span class="ico red"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span><h3>Pi-hole on CasaOS</h3><p>Network-wide DNS filtering and ad blocking, running in Docker on Ubuntu 24.04 LTS.</p></div>
-      <div class="card"><span class="ico green"><svg class="i" aria-hidden="true"><use href="#i-cpu"/></svg></span><h3>Docker</h3><p>Containerized services that are easy to rebuild, update, and roll back.</p></div>
+    <div class="block-head"><div><h2 id="network">Network and servers</h2></div></div>
+    <div class="feature-list">
+      <div class="feature"><h3>UniFi Dream Machine Pro</h3><p>Routing, Wi-Fi, and firewall. IoT devices live on their own isolated VLAN, and every cross-network rule is a single, named allow.</p></div>
+      <div class="feature"><h3>Proxmox VE</h3><p>Hypervisor for Home Assistant, TrueNAS, and the always-on UltroBot control server. My VMs back up to TrueNAS every Sunday.</p></div>
+      <div class="feature"><h3>TrueNAS</h3><p>Network storage for media and snapshots. It holds the weekly Proxmox backups and UltroBot's nightly backups, on a share that can add files but never delete them.</p></div>
+      <div class="feature"><h3>Tailscale</h3><p>WireGuard-based mesh VPN. Proxmox acts as a subnet router, so I can reach the whole lab from anywhere without opening a single port.</p></div>
+      <div class="feature"><h3>Pi-hole on CasaOS</h3><p>Network-wide DNS filtering and ad blocking, running in Docker on Ubuntu 24.04 LTS.</p></div>
+      <div class="feature"><h3>Docker</h3><p>Containerized services that are easy to rebuild, update, and roll back.</p></div>
     </div>
   </section>
 
   <section class="block" aria-labelledby="automation">
-    <div class="block-head"><div><span class="kicker">Automation</span><h2 id="automation">Smart home and alerts</h2></div></div>
-    <div class="grid-3">
-      <div class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg></span><h3>Home Assistant</h3><p>Runs the house, with custom YAML dashboards and themes that match this site.</p></div>
-      <div class="card"><span class="ico green"><svg class="i" aria-hidden="true"><use href="#i-power"/></svg></span><h3>Remote wake</h3><p>A Home Assistant button sends a Wake-on-LAN packet across VLANs, so the AI server can sleep and still come back on demand. If a sleep silently fails, Discord tells me.</p></div>
-      <div class="card"><span class="ico red"><svg class="i" aria-hidden="true"><use href="#i-bell"/></svg></span><h3>Discord command center</h3><p>A private server for homelab alerts through webhooks, agent approvals, and results, plus a Claude Code session I can reach from my phone.</p></div>
+    <div class="block-head"><div><h2 id="automation">Smart home and alerts</h2></div></div>
+    <div class="feature-list">
+      <div class="feature"><h3>Home Assistant</h3><p>Runs the house, with custom YAML dashboards and themes that match this site.</p></div>
+      <div class="feature"><h3>Remote wake</h3><p>A Home Assistant button sends a Wake-on-LAN packet across VLANs, so the AI server can sleep and still come back on demand. If a sleep silently fails, Discord tells me.</p></div>
+      <div class="feature"><h3>Discord command center</h3><p>A private server for homelab alerts through webhooks, agent approvals, and results, plus a Claude Code session I can reach from my phone.</p></div>
     </div>
   </section>
 
   <section class="block" aria-labelledby="ai">
-    <div class="block-head"><div><span class="kicker">AI and dev</span><h2 id="ai">What runs on top</h2></div></div>
-    <div class="grid-3">
-      <div class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg></span><h3>UltroBot</h3><p>My self-hosted agent platform: chat, a sprint board with passkey or Discord push sign-off, and a video studio. A small control server stays up 24/7 and hands AI work to the UltroLab Server. It also watches Proxmox, TrueNAS, and Home Assistant with read-only access.</p></div>
-      <div class="card"><span class="ico green"><svg class="i" aria-hidden="true"><use href="#i-cloud"/></svg></span><h3>Cloudflare</h3><p>A Tunnel publishes the UltroBot dashboard with no open ports. Free-tier Workers run Discord alerts and the live status in the header (HMAC-signed, replay-protected heartbeats), and Email Routing handles my domain's mail.</p></div>
-      <div class="card"><span class="ico red"><svg class="i" aria-hidden="true"><use href="#i-branch"/></svg></span><h3>GitHub</h3><p>Every project goes through PRs with CodeQL, Dependabot, ZAP scans, and pinned Actions before it ships.</p></div>
+    <div class="block-head"><div><h2 id="ai">What runs on top</h2></div></div>
+    <div class="feature-list">
+      <div class="feature"><h3>UltroBot</h3><p>My self-hosted agent platform: chat, a sprint board with passkey or Discord push sign-off, and a video studio. A small control server stays up 24/7 and hands AI work to the UltroLab Server. It also watches Proxmox, TrueNAS, and Home Assistant with read-only access.</p></div>
+      <div class="feature"><h3>Cloudflare</h3><p>A Tunnel publishes the UltroBot dashboard with no open ports. Free-tier Workers run Discord alerts and the live status in the header (HMAC-signed, replay-protected heartbeats).</p></div>
+      <div class="feature"><h3>GitHub</h3><p>Every project goes through PRs with CodeQL, Dependabot, ZAP scans, and pinned Actions before it ships.</p></div>
     </div>
   </section>
 
   <section class="block" aria-labelledby="projects">
     <div class="grid-2">
-      <div class="card">
-        <span class="kicker">In progress</span>
+      <div class="card open">
         <h2 id="projects">Current projects</h2>
         <ul>
-          <li>🎬 UltroBot Studio, a local pipeline that turns an idea into a narrated video</li>
-          <li>📊 Home Assistant dashboards that show the whole lab at a glance</li>
-          <li>🧹 Cleaning up stale devices and unavailable entities in Home Assistant</li>
-          <li>🎙️ A longer voice recording so Studio's narrator sounds more like me</li>
+          <li>UltroBot Studio, a local pipeline that turns an idea into a narrated video</li>
+          <li>Home Assistant dashboards that show the whole lab at a glance</li>
+          <li>Cleaning up stale devices and unavailable entities in Home Assistant</li>
+          <li>A longer voice recording so Studio's narrator sounds more like me</li>
         </ul>
       </div>
-      <div class="card">
-        <span class="kicker">Daily driver</span>
+      <div class="card open">
         <h2 id="workstation">My workstation</h2>
         <p class="muted">I work on <strong>Windows 11</strong>, set up for building and shipping fast:</p>
         <ul>
@@ -181,9 +176,9 @@
     </div>
   </section>
 
+
   <section class="block" aria-labelledby="future">
-    <div class="card">
-      <span class="kicker">Next</span>
+    <div class="card open">
       <h2 id="future">More to come</h2>
       <p class="muted">As my lab grows, I'll share config guides, diagrams, and logs. I'm always learning and iterating, so follow along if you're into self-hosting, privacy-first tooling, or just building cool stuff.</p>
     </div>

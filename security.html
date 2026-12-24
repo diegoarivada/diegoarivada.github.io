@@ -19,12 +19,12 @@
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/rubik-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="assets/css/tokens.css?v=61835f5eb9" />
-  <link rel="stylesheet" href="assets/css/site.css?v=22878fd468" />
+  <link rel="stylesheet" href="assets/css/tokens.css?v=07747c3826" />
+  <link rel="stylesheet" href="assets/css/site.css?v=7f944208e8" />
   <script src="assets/js/theme-init.js?v=411765ce08"></script>
   <script src="assets/js/site.js?v=fdcec24700" defer></script>
   <script src="assets/js/ultrobot-status.js?v=04b397d2b3" defer></script>
-  <script src="assets/js/security.js?v=650243af7f" defer></script>
+  <script src="assets/js/security.js?v=cbfb676e4e" defer></script>
 </head>
 <body>
 <!-- build:sprite -->
@@ -98,9 +98,7 @@
 <main id="maincontent">
 
 <section class="page-hero" aria-labelledby="page-title">
-  <span class="orb orb-blue" aria-hidden="true"></span><span class="orb orb-red" aria-hidden="true"></span>
   <div class="inner">
-    <span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>Security</span>
     <h1 id="page-title">How I think about threats</h1>
     <p class="lead">At work and in what I build. Click through a real threat model, then try to break this site.</p>
     <div class="btn-row hero-jump">
@@ -113,19 +111,18 @@
 
 <div class="wrap">
   <section class="block" id="approach" aria-labelledby="approach-title">
-    <div class="block-head"><div><span class="kicker">Day job</span><h2 id="approach-title">What I do</h2><p>I secure commercial aircraft systems as a Product Security Engineer II and Backup Team Lead in aerospace, helping them meet FAA and EASA airworthiness and cybersecurity requirements. That work stays private, so this page shows how I think through the things I can share.</p></div></div>
-    <div class="grid-2">
-      <div class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span><h3>Security assessments</h3><p>Leading assessments of aircraft systems against FAA and EASA requirements.</p></div>
-      <div class="card"><span class="ico red"><svg class="i" aria-hidden="true"><use href="#i-refresh"/></svg></span><h3>Vulnerability management</h3><p>Finding weak spots, deciding which ones matter most, and making sure they get fixed.</p></div>
-      <div class="card"><span class="ico green"><svg class="i" aria-hidden="true"><use href="#i-plane"/></svg></span><h3>Continued airworthiness</h3><p>Helping keep aircraft systems secure after they enter service.</p></div>
-      <div class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg></span><h3>PKI and TLS</h3><p>Certificate Signing Requests and SSL/TLS configuration for web applications.</p></div>
+    <div class="block-head"><div><h2 id="approach-title">What I do</h2><p>I secure commercial aircraft systems as a Product Security Engineer II and Backup Team Lead in aerospace, helping them meet FAA and EASA airworthiness and cybersecurity requirements. That work stays private, so this page shows how I think through the things I can share.</p></div></div>
+    <div class="feature-list two">
+      <div class="feature"><h3>Security assessments</h3><p>Leading assessments of aircraft systems against FAA and EASA requirements.</p></div>
+      <div class="feature"><h3>Vulnerability management</h3><p>Finding weak spots, deciding which ones matter most, and making sure they get fixed.</p></div>
+      <div class="feature"><h3>Continued airworthiness</h3><p>Helping keep aircraft systems secure after they enter service.</p></div>
+      <div class="feature"><h3>PKI and TLS</h3><p>Certificate Signing Requests and SSL/TLS configuration for web applications.</p></div>
     </div>
   </section>
 
   <section class="block" id="eardeck" aria-labelledby="eardeck-title">
-    <div class="card">
-      <span class="kicker">Threat model</span>
-      <h2 id="eardeck-title">🎧 EarDeck</h2>
+    <div class="card open">
+      <h2 id="eardeck-title">A real threat model: EarDeck</h2>
       <p class="muted">EarDeck is my AirPods tray app for Windows, built in Rust and sold on the Microsoft Store. Any Bluetooth device in range can broadcast anything and pick any name, so the main threat is someone nearby. Pick a side of the attack surface to see what could go wrong there and what stops it.</p>
 
       <div class="stat-row">
@@ -141,11 +138,11 @@
           <line data-zone="local" x1="25" y1="75" x2="50" y2="50" />
           <line data-zone="supply" x1="75" y1="75" x2="50" y2="50" />
         </svg>
-        <button class="zone-btn" type="button" data-zone="radio" aria-pressed="false"><strong>📡 Bluetooth Range</strong><small>Someone nearby</small></button>
-        <button class="zone-btn" type="button" data-zone="popup" aria-pressed="false"><strong>🪟 The Popup</strong><small>Web content in the app</small></button>
-        <button class="zone-btn" type="button" data-zone="local" aria-pressed="false"><strong>💻 Your Computer</strong><small>Startup and settings</small></button>
-        <button class="zone-btn" type="button" data-zone="supply" aria-pressed="false"><strong>📦 Supply Chain</strong><small>Code I depend on</small></button>
-        <div class="map-core" aria-hidden="true"><span>🛡️</span>EarDeck</div>
+        <button class="zone-btn" type="button" data-zone="radio" aria-pressed="false"><strong>Bluetooth Range</strong><small>Someone nearby</small></button>
+        <button class="zone-btn" type="button" data-zone="popup" aria-pressed="false"><strong>The Popup</strong><small>Web content in the app</small></button>
+        <button class="zone-btn" type="button" data-zone="local" aria-pressed="false"><strong>Your Computer</strong><small>Startup and settings</small></button>
+        <button class="zone-btn" type="button" data-zone="supply" aria-pressed="false"><strong>Supply Chain</strong><small>Code I depend on</small></button>
+        <div class="map-core" aria-hidden="true"><span></span>EarDeck</div>
       </div>
 
       <div class="threat-list" id="threat-list" aria-live="polite">
@@ -207,41 +204,41 @@
   </section>
 
   <section class="block" id="standards" aria-labelledby="standards-title">
-    <div class="block-head"><div><span class="kicker">Standards</span><h2 id="standards-title">📜 Standards and tooling</h2><p>In aviation, security has to be shown to a regulator, not just claimed. These are the public standards and tools behind my work.</p></div></div>
-    <div class="info-grid">
-      <div class="info-card"><h3>DO-326B</h3><p>The airworthiness security process: how aircraft security gets planned and shown during certification.</p></div>
-      <div class="info-card"><h3>DO-356B</h3><p>The methods and considerations that put the airworthiness security process into practice.</p></div>
-      <div class="info-card"><h3>DO-178</h3><p>Software considerations for airborne systems and equipment certification.</p></div>
-      <div class="info-card"><h3>FAA and EASA</h3><p>Airworthiness and cybersecurity requirements, including continued airworthiness once aircraft are in service.</p></div>
+    <div class="block-head"><div><h2 id="standards-title">Standards and tooling</h2><p>In aviation, security has to be shown to a regulator, not just claimed. These are the public standards and tools behind my work.</p></div></div>
+    <div class="feature-list two">
+      <div class="feature"><h3>DO-326B</h3><p>The airworthiness security process: how aircraft security gets planned and shown during certification.</p></div>
+      <div class="feature"><h3>DO-356B</h3><p>The methods and considerations that put the airworthiness security process into practice.</p></div>
+      <div class="feature"><h3>DO-178</h3><p>Software considerations for airborne systems and equipment certification.</p></div>
+      <div class="feature"><h3>FAA and EASA</h3><p>Airworthiness and cybersecurity requirements, including continued airworthiness once aircraft are in service.</p></div>
     </div>
     <div class="grid-2 chip-cards">
-      <div class="card"><h3>Disciplines</h3>
+      <div class="card open"><h3>Disciplines</h3>
         <ul class="chip-list"><li>Vulnerability Assessment</li><li>Penetration Testing</li><li>Threat Analysis</li><li>Log Analysis</li><li>Digital Forensics</li><li>Reverse Engineering</li><li>PKI and TLS</li></ul></div>
-      <div class="card"><h3>Toolbox</h3>
+      <div class="card open"><h3>Toolbox</h3>
         <ul class="chip-list"><li>Wireshark</li><li>Kali Linux</li><li>Docker</li><li>Python</li><li>C</li><li>C++</li></ul></div>
     </div>
   </section>
 
   <section class="block" id="this-site" aria-labelledby="site-title">
-    <div class="block-head"><div><span class="kicker">Live test</span><h2 id="site-title">🔒 This site defends itself</h2><p>A security engineer's website should practice what it preaches. GitHub Pages doesn't let me set response headers, so every defense here has to work from the page itself. For example, the Content Security Policy lives in a meta tag at the top of each page.</p></div></div>
-    <div class="info-grid">
-      <div class="info-card"><h3>🧱 Content Security Policy</h3><p>Every page starts from <code>default-src 'none'</code> and only allows what it needs.</p></div>
-      <div class="info-card"><h3>🚫 No inline code</h3><p>All scripts and styles ship as files, so the policy never needs <code>'unsafe-inline'</code>.</p></div>
-      <div class="info-card"><h3>📦 No third-party scripts</h3><p>Even the font and icons are self-hosted, so no outside stylesheet or script can change under me.</p></div>
-      <div class="info-card"><h3>🔐 HTTPS everywhere</h3><p>GitHub enforces HTTPS, and every <code>.dev</code> domain is on the browser HSTS preload list.</p></div>
-      <div class="info-card"><h3>🤖 UltroBot status, safely</h3><p>The status badge asks a separate signed-heartbeat service, never my home server, so this site opens no path into my network.</p></div>
-      <div class="info-card"><h3>📬 security.txt</h3><p>A standard <a href=".well-known/security.txt">RFC 9116 file</a> tells researchers how to reach me.</p></div>
-      <div class="info-card"><h3>🔬 Static analysis</h3><p>CodeQL checks the site's JavaScript on every change and weekly.</p></div>
-      <div class="info-card"><h3>🕷️ Dynamic analysis</h3><p>A ZAP baseline scan runs against a local copy of the site on every change and weekly.</p></div>
-      <div class="info-card"><h3>📌 Pinned actions</h3><p>GitHub Actions are pinned to exact commits, and Dependabot proposes updates.</p></div>
-      <div class="info-card gap"><h3>⚠️ Known gap</h3><p>Clickjacking protection, a few hardening headers, and violation reports need real response headers, which GitHub Pages can't send.</p></div>
+    <div class="block-head"><div><h2 id="site-title">This site defends itself</h2><p>A security engineer's website should practice what it preaches. GitHub Pages doesn't let me set response headers, so every defense here has to work from the page itself. For example, the Content Security Policy lives in a meta tag at the top of each page.</p></div></div>
+    <div class="feature-list">
+      <div class="feature"><h3>Content Security Policy</h3><p>Every page starts from <code>default-src 'none'</code> and only allows what it needs.</p></div>
+      <div class="feature"><h3>No inline code</h3><p>All scripts and styles ship as files, so the policy never needs <code>'unsafe-inline'</code>.</p></div>
+      <div class="feature"><h3>No third-party scripts</h3><p>Even the font and icons are self-hosted, so no outside stylesheet or script can change under me.</p></div>
+      <div class="feature"><h3>HTTPS everywhere</h3><p>GitHub enforces HTTPS, and every <code>.dev</code> domain is on the browser HSTS preload list.</p></div>
+      <div class="feature"><h3>UltroBot status, safely</h3><p>The status badge asks a separate signed-heartbeat service, never my home server, so this site opens no path into my network.</p></div>
+      <div class="feature"><h3>security.txt</h3><p>A standard <a href=".well-known/security.txt">RFC 9116 file</a> tells researchers how to reach me.</p></div>
+      <div class="feature"><h3>Static analysis</h3><p>CodeQL checks the site's JavaScript on every change and weekly.</p></div>
+      <div class="feature"><h3>Dynamic analysis</h3><p>A ZAP baseline scan runs against a local copy of the site on every change and weekly.</p></div>
+      <div class="feature"><h3>Pinned actions</h3><p>GitHub Actions are pinned to exact commits, and Dependabot proposes updates.</p></div>
+      <div class="info-card gap"><h3>Known gap</h3><p>Clickjacking protection, a few hardening headers, and violation reports need real response headers, which GitHub Pages can't send.</p></div>
     </div>
 
     <div class="csp-lab">
-      <h3>🧪 Live test</h3>
+      <h3>Live test</h3>
       <p class="muted">Press the button and this page will attack itself four ways. The results come from your own browser as it runs them, so nothing here is canned.</p>
       <noscript><p>This test needs JavaScript, which is a fair trade on a page about blocking it.</p></noscript>
-      <button id="csp-run" class="btn btn-solid" type="button" hidden>⚡ Try to break it</button>
+      <button id="csp-run" class="btn btn-solid" type="button" hidden>Try to break it</button>
       <div id="csp-results" aria-live="polite"></div>
       <details id="csp-details" hidden>
         <summary>See the policy on this page</summary>
@@ -251,18 +248,16 @@
   </section>
 
   <section class="block" id="homelab" aria-labelledby="home-title">
-    <div class="card">
-      <span class="ico green"><svg class="i" aria-hidden="true"><use href="#i-server"/></svg></span>
-      <h2 id="home-title">🧪 Security at home</h2>
+    <div class="card open">
+      <h2 id="home-title">Security at home</h2>
       <p class="muted">I practice the same habits in my homelab: IoT devices on their own isolated VLAN, Tailscale for remote access with no open ports, a Pi-hole DNS sinkhole, and a Cloudflare Tunnel for the one dashboard that is public.</p>
       <a class="more" href="homelab-case-study.html">Read the homelab case study<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
   </section>
 
   <section class="block" id="report" aria-labelledby="report-title">
-    <div class="card">
-      <span class="ico red"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></span>
-      <h2 id="report-title">📬 Found something?</h2>
+    <div class="card open">
+      <h2 id="report-title">Found something?</h2>
       <p class="muted">If you find a security problem on this site, please email <a href="mailto:admin@diegoarivada.dev">admin@diegoarivada.dev</a> with the steps to reproduce it. This is a personal site, so there's no bug bounty, but I read every report.</p>
       <p class="muted">The same address works for EarDeck. Please include the steps to reproduce it and the EarDeck version.</p>
     </div>

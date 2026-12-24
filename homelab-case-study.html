@@ -19,8 +19,8 @@
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/rubik-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="assets/css/tokens.css?v=61835f5eb9" />
-  <link rel="stylesheet" href="assets/css/site.css?v=22878fd468" />
+  <link rel="stylesheet" href="assets/css/tokens.css?v=07747c3826" />
+  <link rel="stylesheet" href="assets/css/site.css?v=7f944208e8" />
   <script src="assets/js/theme-init.js?v=411765ce08"></script>
   <script src="assets/js/site.js?v=fdcec24700" defer></script>
   <script src="assets/js/ultrobot-status.js?v=04b397d2b3" defer></script>
@@ -97,9 +97,7 @@
 <main id="maincontent">
 
 <section class="page-hero" aria-labelledby="page-title">
-  <span class="orb orb-blue" aria-hidden="true"></span><span class="orb orb-red" aria-hidden="true"></span>
   <div class="inner">
-    <span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg>Case study</span>
     <h1 id="page-title">Homelab case study</h1>
     <p class="lead">A Proxmox + Ubiquiti backbone for a secure, resilient smart home.</p>
   </div>
@@ -108,15 +106,15 @@
 <div class="wrap">
   <section class="block" aria-label="Case study">
     <div class="grid-3">
-      <div class="card"><span class="ico red"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg></span><h2 class="h3">Problem</h2><p>I needed a reliable homelab that hosts home automation, media services, and developer tooling while keeping IoT devices isolated and secure.</p></div>
-      <div class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-server"/></svg></span><h2 class="h3">Approach</h2>
+      <div class="card open"><h2 class="h3">Problem</h2><p>I needed a reliable homelab that hosts home automation, media services, and developer tooling while keeping IoT devices isolated and secure.</p></div>
+      <div class="card open"><h2 class="h3">Approach</h2>
         <ul>
           <li>Proxmox VE runs Home Assistant, TrueNAS, and the always-on UltroBot control server.</li>
           <li>A UniFi Dream Machine Pro handles routing, Wi-Fi, and VLANs, with IoT devices on their own isolated network.</li>
           <li>Tailscale (WireGuard) for remote access and a Cloudflare Tunnel for the public dashboard, so no ports are open.</li>
           <li>Pi-hole filters DNS for the whole house.</li>
         </ul></div>
-      <div class="card"><span class="ico green"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span><h2 class="h3">Result</h2><p>A stable homelab with automated backups, a segmented network, and secure remote access, so I can experiment without touching the IoT devices the house depends on.</p>
+      <div class="card open"><h2 class="h3">Result</h2><p>A stable homelab with automated backups, a segmented network, and secure remote access, so I can experiment without touching the IoT devices the house depends on.</p>
         <ul>
           <li>Weekly VM backups and nightly UltroBot backups to TrueNAS, on a share that can never delete files</li>
           <li>Remote access through Tailscale with zero open ports</li>
@@ -126,13 +124,12 @@
   </section>
 
   <section class="block" aria-labelledby="arch-title">
-    <div class="card">
-      <span class="kicker">Architecture</span>
+    <div class="card open">
       <h2 id="arch-title">How it fits together</h2>
       <p class="muted">Three layers and five flows. Everything in the house sits behind the firewall, and nothing on the internet can open a connection in.</p>
       <div class="arch" role="group" aria-label="Homelab architecture: internet services, the UniFi network edge, and the Proxmox lab, connected by the five numbered flows listed below">
         <div class="arch-zone arch-cloud">
-          <div class="arch-head"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-cloud"/></svg></span><div><span class="arch-label">Internet</span><h3>Outside the house</h3></div></div>
+          <div class="arch-head"><div><span class="arch-label">Internet</span><h3>Outside the house</h3></div></div>
           <ul class="arch-nodes">
             <li class="arch-node"><span class="arch-ic"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg></span><span class="arch-txt"><strong>My phone and laptop</strong><span>Tailscale mesh VPN</span></span><span class="arch-flags"><span class="arch-n f1" aria-hidden="true">1</span></span></li>
             <li class="arch-node"><span class="arch-ic"><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg></span><span class="arch-txt"><strong>diegoarivada.dev</strong><span>GitHub Pages, reads status</span></span><span class="arch-flags"><span class="arch-n f3" aria-hidden="true">3</span></span></li>
@@ -143,7 +140,7 @@
         </div>
         <div class="arch-link" aria-hidden="true"><span class="arch-pulse"></span><span class="arch-pulse p2"></span></div>
         <div class="arch-zone arch-edge">
-          <div class="arch-head"><span class="ico red"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span><div><span class="arch-label">Edge</span><h3>UniFi Dream Machine Pro</h3></div></div>
+          <div class="arch-head"><div><span class="arch-label">Edge</span><h3>UniFi Dream Machine Pro</h3></div></div>
           <p class="arch-note">Firewall, routing, and Wi-Fi. No inbound ports open.</p>
           <ul class="arch-nodes">
             <li class="arch-node"><span class="arch-ic"><svg class="i" aria-hidden="true"><use href="#i-server"/></svg></span><span class="arch-txt"><strong>Lab VLAN</strong><span>Servers and my devices</span></span></li>
@@ -154,7 +151,7 @@
         </div>
         <div class="arch-link" aria-hidden="true"><span class="arch-pulse"></span><span class="arch-pulse p2"></span></div>
         <div class="arch-zone arch-lab">
-          <div class="arch-head"><span class="ico green"><svg class="i" aria-hidden="true"><use href="#i-server"/></svg></span><div><span class="arch-label">Lab</span><h3>Proxmox VE host</h3></div></div>
+          <div class="arch-head"><div><span class="arch-label">Lab</span><h3>Proxmox VE host</h3></div></div>
           <p class="arch-note"><span class="arch-n f1" aria-hidden="true">1</span> Subnet router for Tailscale</p>
           <ul class="arch-nodes">
             <li class="arch-node"><span class="arch-ic"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg></span><span class="arch-txt"><strong>Home Assistant</strong><span>Runs the house</span></span><span class="arch-flags"><span class="arch-n f5" aria-hidden="true">5</span></span></li>
