@@ -19,8 +19,8 @@
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/rubik-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="assets/css/tokens.css?v=61835f5eb9" />
-  <link rel="stylesheet" href="assets/css/site.css?v=22878fd468" />
+  <link rel="stylesheet" href="assets/css/tokens.css?v=07747c3826" />
+  <link rel="stylesheet" href="assets/css/site.css?v=7f944208e8" />
   <script src="assets/js/theme-init.js?v=411765ce08"></script>
   <script src="assets/js/site.js?v=fdcec24700" defer></script>
   <script src="assets/js/app-gallery.js?v=d1707c9981" defer></script>
@@ -98,9 +98,7 @@
 <main id="maincontent">
 
 <section class="page-hero" aria-labelledby="page-title">
-  <span class="orb orb-blue" aria-hidden="true"></span><span class="orb orb-red" aria-hidden="true"></span>
   <div class="inner">
-    <span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg>Apps</span>
     <h1 id="page-title">Apps I build</h1>
     <p class="lead">Windows apps I build because I wanted them to exist. No accounts, no ads, and no tracking. Each one is tested and security reviewed before it ships.</p>
   </div>
@@ -109,15 +107,11 @@
 <div class="wrap">
   <section class="block" aria-labelledby="apps-title">
     <div class="block-head">
-      <div><span class="kicker">Windows</span><h2 id="apps-title">Desktop apps</h2></div>
-      <ul class="app-legend" aria-label="Status key">
-        <li><span class="app-status published">Published</span></li>
-        <li><span class="app-status dev">In Development</span></li>
-      </ul>
+      <div><h2 id="apps-title">Desktop apps</h2></div>
     </div>
     <div class="grid-2 app-grid">
 
-      <article class="card app-card" id="eardeck">
+      <article class="card open app-card" id="eardeck">
         <div class="app-gallery" data-gallery data-interval="4800" tabindex="0" role="region" aria-roledescription="carousel" aria-label="EarDeck screenshots">
           <figure class="slide is-active" role="group" aria-roledescription="slide"><img src="assets/img/apps/eardeck-1.webp" srcset="assets/img/apps/eardeck-1-640.webp 640w, assets/img/apps/eardeck-1-960.webp 960w, assets/img/apps/eardeck-1.webp 1200w" sizes="(max-width: 760px) 100vw, 560px" alt="EarDeck popup by the clock showing AirPods Pro battery for the left bud, right bud, and case" width="1200" height="675" loading="eager" decoding="async" draggable="false" /></figure>
           <figure class="slide" role="group" aria-roledescription="slide"><img src="assets/img/apps/eardeck-2.webp" srcset="assets/img/apps/eardeck-2-640.webp 640w, assets/img/apps/eardeck-2-960.webp 960w, assets/img/apps/eardeck-2.webp 1200w" sizes="(max-width: 760px) 100vw, 560px" alt="Pairing new AirPods in EarDeck: open the case, hold the button, click Connect" width="1200" height="675" loading="lazy" decoding="async" draggable="false" /></figure>
@@ -129,7 +123,6 @@
         </div>
         <div class="app-title">
           <span class="app-name"><img class="app-logo sm" src="assets/img/logos/eardeck.svg" width="36" height="36" alt="" /><h3>EarDeck</h3></span>
-          <span class="app-status published">Published</span>
         </div>
         <p>A lightweight AirPods app for Windows: battery levels, one-click connect, auto-pause when you take a bud out, and easy pairing. Built in Rust.</p>
         <ul class="app-facts">
@@ -146,7 +139,7 @@
         </div>
       </article>
 
-      <article class="card app-card" id="updateall">
+      <article class="card open app-card" id="updateall">
         <div class="app-gallery" data-gallery data-interval="4800" tabindex="0" role="region" aria-roledescription="carousel" aria-label="UpdateAll screenshots">
           <figure class="slide is-active" role="group" aria-roledescription="slide"><img src="assets/img/apps/updateall-1.webp" srcset="assets/img/apps/updateall-1-640.webp 640w, assets/img/apps/updateall-1-960.webp 960w, assets/img/apps/updateall-1.webp 1200w" sizes="(max-width: 760px) 100vw, 560px" alt="UpdateAll listing 21 app updates from Windows Package Manager" width="1200" height="675" loading="lazy" decoding="async" draggable="false" /></figure>
           <figure class="slide" role="group" aria-roledescription="slide"><img src="assets/img/apps/updateall-2.webp" srcset="assets/img/apps/updateall-2-640.webp 640w, assets/img/apps/updateall-2-960.webp 960w, assets/img/apps/updateall-2.webp 1200w" sizes="(max-width: 760px) 100vw, 560px" alt="Dashboard counting pending system, app, developer, and driver updates" width="1200" height="675" loading="lazy" decoding="async" draggable="false" /></figure>
@@ -159,7 +152,6 @@
         </div>
         <div class="app-title">
           <span class="app-name"><img class="app-logo sm" src="assets/img/logos/updateall-128.webp" width="36" height="36" alt="" /><h3>UpdateAll</h3></span>
-          <span class="app-status published">Published</span>
         </div>
         <p>Update everything on your PC from one window: Windows updates, apps through winget, npm and pip packages, and drivers. Version 1.0 is a rebuild with a new design and a full security review.</p>
         <ul class="app-facts">
@@ -174,13 +166,12 @@
         </div>
       </article>
 
-      <article class="card app-card" id="deskhold">
+      <article class="card open app-card" id="deskhold">
         <div class="app-gallery">
           <figure class="slide is-active"><img src="assets/img/apps/deskhold-1.webp" srcset="assets/img/apps/deskhold-1-640.webp 640w, assets/img/apps/deskhold-1-960.webp 960w, assets/img/apps/deskhold-1.webp 1200w" sizes="(max-width: 760px) 100vw, 560px" alt="Deskhold popup showing 7 saved windows across two displays and a Put Windows Back button" width="1200" height="675" loading="lazy" decoding="async" draggable="false" /></figure>
         </div>
         <div class="app-title">
           <span class="app-name"><img class="app-logo sm" src="assets/img/logos/deskhold-128.webp" width="36" height="36" alt="" /><h3>Deskhold</h3></span>
-          <span class="app-status published">Published</span>
         </div>
         <p>Your windows stay where you put them. Deskhold remembers where every window goes on each of your monitor setups, and puts them back after sleep, docking, or a monitor change.</p>
         <ul class="app-facts">
@@ -195,7 +186,7 @@
         </div>
       </article>
 
-      <article class="card app-card" id="glidebridge">
+      <article class="card open app-card" id="glidebridge">
         <div class="app-gallery" data-gallery data-interval="4800" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Glidebridge screenshots">
           <figure class="slide is-active" role="group" aria-roledescription="slide"><img src="assets/img/apps/glidebridge-1.webp" srcset="assets/img/apps/glidebridge-1-640.webp 640w, assets/img/apps/glidebridge-1-960.webp 960w, assets/img/apps/glidebridge-1.webp 1200w" sizes="(max-width: 760px) 100vw, 560px" alt="Diagram of a cursor crossing from a 4K screen to a 1440p one: it jumps and gets stuck without Glidebridge, and crosses smoothly with it" width="1200" height="675" loading="lazy" decoding="async" draggable="false" /></figure>
           <figure class="slide" role="group" aria-roledescription="slide"><img src="assets/img/apps/glidebridge-2.webp" srcset="assets/img/apps/glidebridge-2-640.webp 640w, assets/img/apps/glidebridge-2-960.webp 960w, assets/img/apps/glidebridge-2.webp 1200w" sizes="(max-width: 760px) 100vw, 560px" alt="Glidebridge settings showing two screens, their sizes, and how the cursor lines up between them" width="1200" height="675" loading="lazy" decoding="async" draggable="false" /></figure>
@@ -205,7 +196,6 @@
         </div>
         <div class="app-title">
           <span class="app-name"><img class="app-logo sm" src="assets/img/logos/glidebridge-128.webp" width="36" height="36" alt="" /><h3>Glidebridge</h3></span>
-          <span class="app-status published">Published</span>
         </div>
         <p>Your cursor glides between screens of different resolutions, like a 4K monitor next to a 1440p one. No jumps when it crosses, and no stuck corners where the smaller screen ends.</p>
         <ul class="app-facts">
@@ -224,12 +214,12 @@
   </section>
 
   <section class="block" aria-labelledby="building-title">
-    <div class="block-head"><div><span class="kicker">Next up</span><h2 id="building-title">In the workshop</h2></div></div>
+    <div class="block-head"><div><h2 id="building-title">In the workshop</h2></div></div>
     <div class="grid-2">
-      <article class="card app-card" id="local-video-studio">
+      <article class="card open app-card" id="local-video-studio">
         <div class="app-title">
           <span class="app-name"><img class="app-logo sm" src="assets/img/logos/local-video-studio.svg" width="36" height="36" alt="" /><h3>Local Video Studio</h3></span>
-          <span class="app-status dev">In Development</span>
+          <span class="app-status dev">In development</span>
         </div>
         <p>Type a topic and get a narrated YouTube video draft back, with script, voice-over, stock footage, captions, and a thumbnail. Runs on your own PC with free, open-source tools.</p>
         <div class="links-row">
@@ -237,8 +227,7 @@
           <a class="more" href="coding.html#projects">More about it<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
-      <article class="card">
-        <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg></span>
+      <article class="card open">
         <h3>Have an idea?</h3>
         <p>I'm always looking for the next useful thing to build. If there's a Windows app you wish existed, tell me about it.</p>
         <div class="links-row"><a class="more" href="index.html#contact">Send an idea<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>

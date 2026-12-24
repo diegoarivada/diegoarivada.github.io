@@ -20,8 +20,8 @@
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/rubik-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="assets/css/tokens.css?v=61835f5eb9" />
-  <link rel="stylesheet" href="assets/css/site.css?v=22878fd468" />
+  <link rel="stylesheet" href="assets/css/tokens.css?v=07747c3826" />
+  <link rel="stylesheet" href="assets/css/site.css?v=7f944208e8" />
   <script src="assets/js/theme-init.js?v=411765ce08"></script>
   <script src="assets/js/site.js?v=fdcec24700" defer></script>
   <script src="assets/js/app-gallery.js?v=d1707c9981" defer></script>
@@ -99,11 +99,9 @@
 <main id="maincontent">
 
 <section class="page-hero" aria-labelledby="page-title">
-  <span class="orb orb-blue" aria-hidden="true"></span><span class="orb orb-red" aria-hidden="true"></span>
   <div class="inner">
-    <span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-headphones"/></svg>EarDeck for Windows</span>
     <h1 id="page-title">Your AirPods, at home on Windows</h1>
-    <p class="lead">See your AirPods battery, connect in one click, and pause your music when you take one out. A small, private app that lives by your clock.</p>
+    <p class="lead">EarDeck shows your AirPods battery, connects in one click, and pauses your music when you take one out. It's a small, private app that lives by your clock.</p>
     <div class="btn-row">
       <a class="btn btn-light" href="https://apps.microsoft.com/detail/9PDFKDK74B6R?cid=diegoarivada-eardeck&amp;mode=direct" target="_blank" rel="noopener noreferrer">Get it from the Microsoft Store<svg class="i" aria-hidden="true"><use href="#i-external"/></svg></a>
       <a class="btn btn-ghost" href="#features">See what it does</a>
@@ -113,8 +111,8 @@
 
 <div class="wrap">
   <section class="block" aria-labelledby="look-title">
-    <div class="block-head"><div><span class="kicker">A quick look</span><h2 id="look-title">Everything in one popup</h2><p>Click the EarDeck icon by your clock. Battery, connect, volume and your settings are all right there.</p></div></div>
-    <div class="card app-card">
+    <div class="block-head"><div><h2 id="look-title">Everything in one popup</h2><p>Click the EarDeck icon by your clock. Battery, connect, volume and your settings are all right there.</p></div></div>
+    <div class="card open app-card">
       <div class="app-gallery" data-gallery data-interval="4800" tabindex="0" role="region" aria-roledescription="carousel" aria-label="EarDeck screenshots">
           <figure class="slide is-active" role="group" aria-roledescription="slide"><img src="assets/img/apps/eardeck-1.webp" srcset="assets/img/apps/eardeck-1-640.webp 640w, assets/img/apps/eardeck-1-960.webp 960w, assets/img/apps/eardeck-1.webp 1200w" sizes="(max-width: 760px) 100vw, 560px" alt="EarDeck popup by the clock showing AirPods Pro battery for the left bud, right bud, and case" width="1200" height="675" loading="eager" decoding="async" draggable="false" /></figure>
           <figure class="slide" role="group" aria-roledescription="slide"><img src="assets/img/apps/eardeck-2.webp" srcset="assets/img/apps/eardeck-2-640.webp 640w, assets/img/apps/eardeck-2-960.webp 960w, assets/img/apps/eardeck-2.webp 1200w" sizes="(max-width: 760px) 100vw, 560px" alt="Pairing new AirPods in EarDeck: open the case, hold the button, click Connect" width="1200" height="675" loading="lazy" decoding="async" draggable="false" /></figure>
@@ -128,38 +126,38 @@
   </section>
 
   <section class="block" id="features" aria-labelledby="features-title">
-    <div class="block-head"><div><span class="kicker">Features</span><h2 id="features-title">What you get</h2><p>The things Windows leaves out when you use AirPods.</p></div></div>
-    <div class="grid-3">
-      <article class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg></span><h3>Battery at a glance</h3><p>Left, right and case for earbuds, or one level for AirPods Max. A notification warns you at 20%.</p></article>
-      <article class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-headphones"/></svg></span><h3>One-click connect</h3><p>Connect and disconnect from the tray, and switch between more than one pair in My Devices.</p></article>
-      <article class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg></span><h3>Automatic Pause</h3><p>Take an AirPod out and your music pauses. Put it back and it picks up where you left off.</p></article>
-      <article class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-volume"/></svg></span><h3>Automatic Switching</h3><p>Windows sound moves to your AirPods the moment they connect, with a volume slider just for them.</p></article>
-      <article class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-refresh"/></svg></span><h3>Easy pairing</h3><p>Pair new AirPods right inside the app, without digging through Bluetooth settings.</p></article>
-      <article class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-cpu"/></svg></span><h3>Light on your PC</h3><p>About 22 MB in Task Manager and under 0.3% of one CPU core while it sits by your clock.</p></article>
+    <div class="block-head"><div><h2 id="features-title">What you get</h2><p>The things Windows leaves out when you use AirPods.</p></div></div>
+    <div class="feature-list">
+      <article class="feature"><h3>Battery at a glance</h3><p>Left, right and case for earbuds, or one level for AirPods Max. A notification warns you at 20%.</p></article>
+      <article class="feature"><h3>One-click connect</h3><p>Connect and disconnect from the tray, and switch between more than one pair in My Devices.</p></article>
+      <article class="feature"><h3>Automatic Pause</h3><p>Take an AirPod out and your music pauses. Put it back and it picks up where you left off.</p></article>
+      <article class="feature"><h3>Automatic Switching</h3><p>Windows sound moves to your AirPods the moment they connect, with a volume slider just for them.</p></article>
+      <article class="feature"><h3>Easy pairing</h3><p>Pair new AirPods right inside the app, without digging through Bluetooth settings.</p></article>
+      <article class="feature"><h3>Light on your PC</h3><p>About 22 MB in Task Manager and under 0.3% of one CPU core while it sits by your clock.</p></article>
     </div>
   </section>
 
   <section class="block" aria-labelledby="private-title">
-    <div class="block-head"><div><span class="kicker">Privacy</span><h2 id="private-title">Private by design</h2><p>Built by a product security engineer, and it shows.</p></div></div>
-    <div class="grid-3">
-      <article class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-wifi"/></svg></span><h3>No internet</h3><p>EarDeck itself never connects to the internet. There are no servers to send anything to.</p></article>
-      <article class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg></span><h3>No tracking</h3><p>No analytics, no ads, no crash reports and no third-party SDKs.</p></article>
-      <article class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span><h3>No admin, no drivers</h3><p>It runs as you, with no kernel driver. Read the <a href="security.html#eardeck">threat model</a> and the <a href="eardeck-privacy.html">privacy policy</a>.</p></article>
+    <div class="block-head"><div><h2 id="private-title">Private by design</h2><p>Built by a product security engineer, and it shows.</p></div></div>
+    <div class="feature-list">
+      <article class="feature"><h3>No internet</h3><p>EarDeck itself never connects to the internet. There are no servers to send anything to.</p></article>
+      <article class="feature"><h3>No tracking</h3><p>No analytics, no ads, no crash reports and no third-party SDKs.</p></article>
+      <article class="feature"><h3>No admin, no drivers</h3><p>It runs as you, with no kernel driver. Read the <a href="security.html#eardeck">threat model</a> and the <a href="eardeck-privacy.html">privacy policy</a>.</p></article>
     </div>
   </section>
 
   <section class="block" aria-labelledby="start-title">
-    <div class="block-head"><div><span class="kicker">Get started</span><h2 id="start-title">Up and running in a minute</h2></div></div>
-    <div class="grid-3">
-      <article class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg></span><h3>1. Get it</h3><p><a href="https://apps.microsoft.com/detail/9PDFKDK74B6R?cid=diegoarivada-eardeck&amp;mode=direct" target="_blank" rel="noopener noreferrer">Open EarDeck on the Microsoft Store</a> and click the button to install it. No admin account needed.</p></article>
-      <article class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-headphones"/></svg></span><h3>2. Open it</h3><p>Click the EarDeck icon by your clock. If you don't see it, click the small ^ arrow next to the clock.</p></article>
-      <article class="card"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span><h3>3. Connect</h3><p>Click Connect. New AirPods? Click + and follow the steps to pair them. You're done.</p></article>
+    <div class="block-head"><div><h2 id="start-title">Up and running in a minute</h2></div></div>
+    <div class="feature-list">
+      <article class="feature"><h3>1. Get it</h3><p><a href="https://apps.microsoft.com/detail/9PDFKDK74B6R?cid=diegoarivada-eardeck&amp;mode=direct" target="_blank" rel="noopener noreferrer">Open EarDeck on the Microsoft Store</a> and click the button to install it. No admin account needed.</p></article>
+      <article class="feature"><h3>2. Open it</h3><p>Click the EarDeck icon by your clock. If you don't see it, click the small ^ arrow next to the clock.</p></article>
+      <article class="feature"><h3>3. Connect</h3><p>Click Connect. New AirPods? Click + and follow the steps to pair them. You're done.</p></article>
     </div>
   </section>
 
   <section class="block" aria-labelledby="faq-title">
-    <div class="block-head"><div><span class="kicker">Questions</span><h2 id="faq-title">Good to know</h2></div></div>
-    <div class="card prose">
+    <div class="block-head"><div><h2 id="faq-title">Good to know</h2></div></div>
+    <div class="card open prose">
       <details><summary>Which headphones work?</summary><p>AirPods, AirPods Pro, AirPods Max and several Beats models, on Windows 10 or 11 (64-bit) with Bluetooth. It's tested on Windows 11.</p></details>
       <details><summary>How much does it cost?</summary><p>EarDeck is a one-time purchase on the Microsoft Store. There's no subscription, and the Store handles payment and refunds.</p></details>
       <details><summary>Can it change noise control modes?</summary><p>No. Windows can't switch them without a kernel driver, and that would weaken your computer's security, so EarDeck leaves it out on purpose. Press and hold the stem, or the noise control button on AirPods Max.</p></details>

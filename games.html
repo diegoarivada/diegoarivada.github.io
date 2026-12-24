@@ -19,8 +19,8 @@
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/rubik-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="assets/css/tokens.css?v=61835f5eb9" />
-  <link rel="stylesheet" href="assets/css/site.css?v=22878fd468" />
+  <link rel="stylesheet" href="assets/css/tokens.css?v=07747c3826" />
+  <link rel="stylesheet" href="assets/css/site.css?v=7f944208e8" />
   <script src="assets/js/theme-init.js?v=411765ce08"></script>
   <script src="assets/js/site.js?v=fdcec24700" defer></script>
   <script src="assets/js/ultrobot-status.js?v=04b397d2b3" defer></script>
@@ -101,9 +101,7 @@
 <main id="maincontent">
 
 <section class="page-hero" aria-labelledby="page-title">
-  <span class="orb orb-blue" aria-hidden="true"></span><span class="orb orb-red" aria-hidden="true"></span>
   <div class="inner">
-    <span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-gamepad"/></svg>Games</span>
     <h1 id="page-title">UltroBot's arcade</h1>
     <p class="lead">Retro games set in the same server room as Nap Run. Pick one and try to beat your best score.</p>
   </div>
@@ -114,7 +112,7 @@
   <section class="block" id="bit-maze" aria-labelledby="mz-title">
     <div class="card nap-card arcade-card">
       <div class="block-head">
-        <div><span class="kicker">Game 1</span><h2 id="mz-title">Bit Maze</h2></div>
+        <div><h2 id="mz-title">Bit Maze</h2></div>
         <div class="nap-scores arcade-scores" aria-live="off"><span>Score <b data-mz="score">00000</b></span><span>Best <b data-mz="best">00000</b></span><span>Lives <b data-mz="lives">3</b></span><span>Level <b data-mz="level">1</b></span></div>
       </div>
       <div class="arcade-stage">
@@ -128,13 +126,11 @@
       <p class="sr-only" aria-live="polite" data-mz="live"></p>
     </div>
     <div class="grid-2 game-info">
-      <div class="card">
-        <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-cpu"/></svg></span>
+      <div class="card open">
         <h3>What it is</h3>
         <p>A retro maze chase in the server room. UltroBot is collecting every data bit on the floor while four bugs hunt it down, and each bug has its own way of chasing. Grab a security patch and the tables turn for a few seconds.</p>
       </div>
-      <div class="card">
-        <span class="ico red"><svg class="i" aria-hidden="true"><use href="#i-terminal"/></svg></span>
+      <div class="card open">
         <h3>How to play</h3>
         <ol class="game-steps">
           <li><b>Start</b> by clicking the game or pressing <kbd>Enter</kbd>.</li>
@@ -151,7 +147,7 @@
   <section class="block" id="bug-blaster" aria-labelledby="bb-title">
     <div class="card nap-card arcade-card">
       <div class="block-head">
-        <div><span class="kicker">Game 2</span><h2 id="bb-title">Bug Blaster</h2></div>
+        <div><h2 id="bb-title">Bug Blaster</h2></div>
         <div class="nap-scores arcade-scores" aria-live="off"><span>Score <b data-bb="score">00000</b></span><span>Best <b data-bb="best">00000</b></span><span>Lives <b data-bb="lives">3</b></span><span>Wave <b data-bb="level">1</b></span></div>
       </div>
       <div class="arcade-stage">
@@ -170,13 +166,11 @@
       <p class="sr-only" aria-live="polite" data-bb="live"></p>
     </div>
     <div class="grid-2 game-info">
-      <div class="card">
-        <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span>
+      <div class="card open">
         <h3>What it is</h3>
         <p>A retro shooter where malware comes in waves. Bugs, worms, and viruses march down the screen toward UltroBot, and a blue firewall is the only cover. Every wave you clear sends a faster one.</p>
       </div>
-      <div class="card">
-        <span class="ico red"><svg class="i" aria-hidden="true"><use href="#i-terminal"/></svg></span>
+      <div class="card open">
         <h3>How to play</h3>
         <ol class="game-steps">
           <li><b>Start</b> by clicking the game or pressing <kbd>Enter</kbd>.</li>
@@ -190,8 +184,7 @@
   </section>
 
   <section class="block" aria-label="More games">
-    <a class="card" href="agents.html#nap-run">
-      <span class="ico green"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg></span>
+    <a class="card open" href="agents.html#nap-run">
       <h3>Looking for Nap Run?</h3><p>The original UltroBot runner still lives on the UltroBot page.</p>
       <span class="more">Play Nap Run<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
     </a>

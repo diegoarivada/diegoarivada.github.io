@@ -158,6 +158,6 @@
     }
 
     runBtn.disabled = false;
-    runBtn.textContent = '⚡ Run it again';
+    runBtn.textContent = 'Run it again';
   });
 })();

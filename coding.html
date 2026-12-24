@@ -19,8 +19,8 @@
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/rubik-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="assets/css/tokens.css?v=61835f5eb9" />
-  <link rel="stylesheet" href="assets/css/site.css?v=22878fd468" />
+  <link rel="stylesheet" href="assets/css/tokens.css?v=07747c3826" />
+  <link rel="stylesheet" href="assets/css/site.css?v=7f944208e8" />
   <script src="assets/js/theme-init.js?v=411765ce08"></script>
   <script src="assets/js/site.js?v=fdcec24700" defer></script>
   <script src="assets/js/ultrobot-status.js?v=04b397d2b3" defer></script>
@@ -97,9 +97,7 @@
 <main id="maincontent">
 
 <section class="page-hero" aria-labelledby="page-title">
-  <span class="orb orb-blue" aria-hidden="true"></span><span class="orb orb-red" aria-hidden="true"></span>
   <div class="inner">
-    <span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg>Coding</span>
     <h1 id="page-title">Projects and experiments</h1>
     <p class="lead">Tools, apps, and experiments in security, systems, and software.</p>
   </div>
@@ -107,11 +105,11 @@
 
 <div class="wrap">
   <section class="block" id="projects" aria-labelledby="feat-title">
-    <div class="block-head"><div><span class="kicker">Featured</span><h2 id="feat-title">What I'm proudest of</h2></div></div>
-    <div class="grid-2">
-      <article class="card lift">
-        <img class="app-logo" src="assets/img/logos/eardeck.svg" width="52" height="52" alt="" />
-        <h3>🎧 EarDeck</h3>
+    <div class="block-head"><div><h2 id="feat-title">What I'm proudest of</h2></div></div>
+    <div class="rows">
+      <article class="row">
+        <div class="row-name"><img class="app-logo" src="assets/img/logos/eardeck.svg" width="52" height="52" alt="" /><h3>EarDeck</h3></div>
+        <div>
         <p>A lightweight AirPods app for Windows with battery levels, one-click connect, and easy pairing, built in Rust. A one-time purchase on the Microsoft Store.</p>
         <ul>
           <li>Runs without admin rights, installs no drivers, and sends no data anywhere</li>
@@ -123,10 +121,11 @@
           <a class="more" href="https://apps.microsoft.com/detail/9PDFKDK74B6R" target="_blank" rel="noopener noreferrer">Get it from the Microsoft Store<svg class="i" aria-hidden="true"><use href="#i-external"/></svg></a>
           <a class="more" href="security.html#eardeck">Explore the threat model<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
+        </div>
       </article>
-      <article class="card lift">
-        <img class="app-logo" src="assets/img/logos/local-video-studio.svg" width="52" height="52" alt="" />
-        <h3>🎬 Local Video Studio</h3>
+      <article class="row">
+        <div class="row-name"><img class="app-logo" src="assets/img/logos/local-video-studio.svg" width="52" height="52" alt="" /><h3>Local Video Studio</h3></div>
+        <div>
         <p>Type a topic and get a narrated YouTube video draft back, with the script, voice-over, stock footage, captions, chapters, and a thumbnail. Everything runs on your own PC with free, open-source tools.</p>
         <ul>
           <li>Stack: Ollama for the script, Chatterbox for the voice, Pixabay for footage, and FFmpeg for the edit</li>
@@ -138,17 +137,19 @@
           <a class="more" href="https://github.com/diegoarivada/local-video-studio" target="_blank" rel="noopener noreferrer">View on GitHub<svg class="i" aria-hidden="true"><use href="#i-external"/></svg></a>
           <a class="more" href="agents.html#studio">How I use it in UltroBot<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
+        </div>
       </article>
-      <article class="card lift">
-        <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-cpu"/></svg></span>
-        <h3>🤖 UltroBot</h3>
+      <article class="row">
+        <div class="row-name"><h3>UltroBot</h3></div>
+        <div>
         <p>My private AI workspace on my own hardware: chat, file making, AI coding agents with human-approved pushes, and the video studio above.</p>
         <span class="status-pill plain dot-only" role="img" aria-label="UltroLab Server status"><span class="pill-dot if-awake" aria-hidden="true"></span><span class="pill-zz if-asleep" aria-hidden="true"></span></span>
         <div class="links-row"><a class="more" href="agents.html">Meet UltroBot<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+        </div>
       </article>
-      <article class="card lift">
-        <img class="app-logo" src="assets/img/logos/updateall-128.webp" width="52" height="52" alt="" />
-        <h3>🔄 UpdateAll</h3>
+      <article class="row">
+        <div class="row-name"><img class="app-logo" src="assets/img/logos/updateall-128.webp" width="52" height="52" alt="" /><h3>UpdateAll</h3></div>
+        <div>
         <p>A free Windows app that updates everything on your PC from one window: Windows updates, apps through winget, npm and pip packages, and drivers. Version 1.0 is a full rebuild and is now on the Microsoft Store.</p>
         <ul>
           <li>New design to match this site, in light and dark mode, with live progress and logs</li>
@@ -161,10 +162,11 @@
           <a class="more" href="apps.html#updateall">See it on the Apps page<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="more" href="updateall-privacy.html">Privacy<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
+        </div>
       </article>
-      <article class="card lift">
-        <img class="app-logo" src="assets/img/logos/deskhold-128.webp" width="52" height="52" alt="" loading="lazy" decoding="async" />
-        <h3>🪟 Deskhold</h3>
+      <article class="row">
+        <div class="row-name"><img class="app-logo" src="assets/img/logos/deskhold-128.webp" width="52" height="52" alt="" loading="lazy" decoding="async" /><h3>Deskhold</h3></div>
+        <div>
         <p>A tray app that puts your windows back where you had them after sleep, docking, or a monitor change. A one-time purchase on the Microsoft Store, with a 7-day free trial.</p>
         <ul>
           <li>Keeps a separate layout for each monitor setup</li>
@@ -177,10 +179,11 @@
           <a class="more" href="apps.html#deskhold">See it on the Apps page<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="more" href="deskhold-privacy.html">Privacy<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
+        </div>
       </article>
-      <article class="card lift">
-        <img class="app-logo" src="assets/img/logos/glidebridge-128.webp" width="52" height="52" alt="" loading="lazy" decoding="async" />
-        <h3>🖱️ Glidebridge</h3>
+      <article class="row">
+        <div class="row-name"><img class="app-logo" src="assets/img/logos/glidebridge-128.webp" width="52" height="52" alt="" loading="lazy" decoding="async" /><h3>Glidebridge</h3></div>
+        <div>
         <p>A tray app that moves your cursor smoothly between screens of different resolutions. A one-time purchase on the Microsoft Store, with a 7-day free trial.</p>
         <ul>
           <li>Uses each screen's real size, so the cursor lands where your eyes expect</li>
@@ -193,16 +196,17 @@
           <a class="more" href="apps.html#glidebridge">See it on the Apps page<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="more" href="glidebridge-privacy.html">Privacy<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
+        </div>
       </article>
     </div>
   </section>
 
   <section class="block" aria-labelledby="homelab-title">
-    <div class="block-head"><div><span class="kicker">Infrastructure</span><h2 id="homelab-title">Homelab: Proxmox + Ubiquiti</h2></div></div>
-    <div class="grid-2">
-      <article class="card lift">
-        <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-server"/></svg></span>
-        <h3>🖥️ Servers and network</h3>
+    <div class="block-head"><div><h2 id="homelab-title">Homelab: Proxmox + Ubiquiti</h2></div></div>
+    <div class="rows">
+      <article class="row">
+        <div class="row-name"><h3>Servers and network</h3></div>
+        <div>
         <p>Proxmox VE runs Home Assistant, TrueNAS, and the always-on UltroBot control server, all on a UniFi Dream Machine Pro network.</p>
         <ul>
           <li>IoT devices live on their own isolated VLAN, and every cross-network rule is a single, named allow</li>
@@ -214,10 +218,11 @@
           <a class="more" href="homelab.html#network">See the full setup<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="more" href="homelab-case-study.html">Read the case study<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
+        </div>
       </article>
-      <article class="card lift">
-        <span class="ico green"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg></span>
-        <h3>🔐 Remote access with no open ports</h3>
+      <article class="row">
+        <div class="row-name"><h3>Remote access with no open ports</h3></div>
+        <div>
         <p>Nothing in the house is exposed to the internet. I reach the lab through a private mesh VPN, and public pages go out through Cloudflare.</p>
         <ul>
           <li>Tailscale (WireGuard) with Proxmox as a subnet router, so the whole lab is reachable from anywhere</li>
@@ -229,18 +234,19 @@
           <a class="more" href="homelab.html#ai">What runs on top<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="more" href="security.html">How I secure it<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
+        </div>
       </article>
     </div>
   </section>
 
   <section class="block" aria-labelledby="more-title">
-    <div class="block-head"><div><span class="kicker">More</span><h2 id="more-title">Earlier builds</h2></div></div>
-    <div class="grid-3">
-      <a class="card" href="https://github.com/diegoarivada/MATTY" target="_blank" rel="noopener noreferrer"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-terminal"/></svg></span><h3>🧪 MATTY</h3><p>A shell-based CLI assistant that automates common command-line workflows.</p><span class="more">View on GitHub<svg class="i" aria-hidden="true"><use href="#i-external"/></svg></span></a>
-      <a class="card" href="https://github.com/diegoarivada/shellhacks-project" target="_blank" rel="noopener noreferrer"><span class="ico green"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg></span><h3>🐍 Banking API GUI</h3><p>Built at ShellHacks: a Python GUI that uses Capital One APIs to manage financial data.</p><span class="more">View on GitHub<svg class="i" aria-hidden="true"><use href="#i-external"/></svg></span></a>
-      <a class="card" href="https://github.com/diegoarivada/Water-Quality-Prediction-using-ML-technique" target="_blank" rel="noopener noreferrer"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-droplet"/></svg></span><h3>💧 Water Quality Prediction</h3><p>A machine learning model that predicts water quality from a set of measured parameters.</p><span class="more">View on GitHub<svg class="i" aria-hidden="true"><use href="#i-external"/></svg></span></a>
-      <div class="card"><span class="ico red"><svg class="i" aria-hidden="true"><use href="#i-trophy"/></svg></span><h3>🏆 Hackathons</h3><p>Competed in AR/VR, cybersecurity, and machine learning/AI hackathons, building working prototypes under tight deadlines.</p></div>
-      <a class="card" href="https://github.com/diegoarivada/old_website" target="_blank" rel="noopener noreferrer"><span class="ico green"><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg></span><h3>🌐 Old website</h3><p>An archived version of my personal website, showing earlier web development work.</p><span class="more">View on GitHub<svg class="i" aria-hidden="true"><use href="#i-external"/></svg></span></a>
+    <div class="block-head"><div><h2 id="more-title">Earlier builds</h2></div></div>
+    <div class="rows">
+      <article class="row"><div class="row-name"><h3>MATTY</h3></div><div><p>A shell-based CLI assistant that automates common command-line workflows.</p><a class="more" href="https://github.com/diegoarivada/MATTY" target="_blank" rel="noopener noreferrer">View on GitHub<svg class="i" aria-hidden="true"><use href="#i-external"/></svg></a></div></article>
+      <article class="row"><div class="row-name"><h3>Banking API GUI</h3></div><div><p>Built at ShellHacks: a Python GUI that uses Capital One APIs to manage financial data.</p><a class="more" href="https://github.com/diegoarivada/shellhacks-project" target="_blank" rel="noopener noreferrer">View on GitHub<svg class="i" aria-hidden="true"><use href="#i-external"/></svg></a></div></article>
+      <article class="row"><div class="row-name"><h3>Water Quality Prediction</h3></div><div><p>A machine learning model that predicts water quality from a set of measured parameters.</p><a class="more" href="https://github.com/diegoarivada/Water-Quality-Prediction-using-ML-technique" target="_blank" rel="noopener noreferrer">View on GitHub<svg class="i" aria-hidden="true"><use href="#i-external"/></svg></a></div></article>
+      <article class="row"><div class="row-name"><h3>Hackathons</h3></div><div><p>Competed in AR/VR, cybersecurity, and machine learning/AI hackathons, building working prototypes under tight deadlines.</p></div></article>
+      <article class="row"><div class="row-name"><h3>Old website</h3></div><div><p>An archived version of my personal website, showing earlier web development work.</p><a class="more" href="https://github.com/diegoarivada/old_website" target="_blank" rel="noopener noreferrer">View on GitHub<svg class="i" aria-hidden="true"><use href="#i-external"/></svg></a></div></article>
     </div>
   </section>
 </div>

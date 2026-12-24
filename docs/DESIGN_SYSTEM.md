@@ -14,21 +14,23 @@ One set of tokens shared by diegoarivada.dev and the UltroBot dashboard.
 | `--bg` | `#f4f6fb` | `#0b1220` | Page |
 | `--card` | `#ffffff` | `#131c2e` | Cards |
 | `--muted` | `#5c6b80` | `#9fb0c8` | Secondary text |
-| `--grad` | blue → red, 120° | | Monogram, kickers, primary buttons |
+| `--grad` | blue → red, 120° | | The logo only |
 
 All text pairs meet WCAG AA (4.5:1 body, 3:1 large).
 
 ## Type
 
-Rubik, self-hosted, variable 300–900. Hero 40–64 px bold, section titles 26–34 px, body 16 px at 1.6 line height. Kickers are 12 px uppercase with gradient text.
+Rubik, self-hosted, variable 300–900. Page titles 34–46 px at weight 600, section titles 26–34 px, body 16 px at 1.6 line height. No labels above headings.
 
 ## Shape and depth
 
-Radius 20 px on cards, 12 px on buttons and inputs, full pill on badges. Two-layer soft shadow. Cards lift 3 px on hover.
+Radius 12 px on boxes, 8 px on buttons and inputs. No shadows on content and nothing lifts on hover.
 
 ## Components
 
-Top bar, status pill, hero, eyebrow, button (primary, ghost, solid, outline), card, icon tile, bento grid, timeline, chip group, feed row, pipeline step, live stat tile.
+Top bar, status pill, flat navy page header, button (light, ghost, solid, outline), feature list (open columns), rows (name left, story right), gallery, feed row, pipeline step.
+
+Since December 23, 2026: no blurry color blobs, gradient text, icon tiles, or emoji in headings. Text sits on the page. Use a box (`.card`) only for one contained thing, like a game, and `.card.open` for everything else.
 
 Icons are inline SVG in the Lucide style (ISC license), stroke 2, 18–22 px. No icon font, no CDN.
 
