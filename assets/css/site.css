@@ -271,6 +271,30 @@ a.card:hover h3 { color: var(--blue); }
 }
 @media (max-width: 560px) { .feature-list, .feature-list.two { grid-template-columns: minmax(0, 1fr); } }
 
+/* Spec list: one compact line per item (Homelab page) */
+.spec-list { margin: 0; border-bottom: 1px solid var(--line); }
+.spec-list > div { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: .2rem 3rem; padding: .9rem 0; border-top: 1px solid var(--line); }
+.spec-list dt { font-weight: 600; }
+.spec-list dd { margin: 0; max-width: 42rem; color: var(--muted); font-size: var(--fs-ui); }
+
+/* Wake path: how the AI server gets woken up (Homelab page) */
+.wake-intro { max-width: 42rem; margin: 0; }
+.wake { list-style: none; margin: 2rem 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.wake li { position: relative; padding: 1.4rem 1.6rem 0 0; }
+.wake li::before { content: ""; position: absolute; z-index: 1; left: 0; top: -6px; width: 14px; height: 14px; border-radius: 50%; background: var(--blue); }
+.wake li:not(:last-child)::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: var(--blue); }
+.wake li:last-child::before { background: var(--bg); border: 2px solid var(--blue); box-sizing: border-box; }
+.wake strong { display: block; font-size: var(--fs-h3); font-weight: 600; }
+.wake p { margin: .3rem 0 0; color: var(--muted); font-size: var(--fs-ui); }
+@media (max-width: 760px) {
+  .spec-list > div { grid-template-columns: minmax(0, 1fr); }
+  .wake { grid-template-columns: minmax(0, 1fr); }
+  .wake li { padding: 0 0 1.4rem 2rem; }
+  .wake li:last-child { padding-bottom: 0; }
+  .wake li::before { top: 5px; }
+  .wake li:not(:last-child)::after { left: 6px; right: auto; top: 12px; bottom: -12px; width: 2px; height: auto; }
+}
+
 /* ---------- Robot ---------- */
 .bot { width: 100%; height: 100%; overflow: visible; display: block; }
 .bot .head { fill: #fff; stroke: #1d3557; stroke-width: 3; transition: fill .6s ease; }
@@ -602,25 +626,8 @@ html.nap-locked, html.nap-locked body { overflow: hidden; overscroll-behavior: n
 .app-gallery .slide { position: absolute; inset: 0; margin: 0; opacity: 0; visibility: hidden; }
 .app-gallery .slide img { display: block; width: 100%; height: 100%; object-fit: cover; user-select: none; -webkit-user-drag: none; }
 .app-gallery .slide.is-active { opacity: 1; visibility: visible; z-index: 2; }
-.app-gallery .slide.is-leaving { visibility: visible; z-index: 1; }
-.app-gallery.is-ready .slide.is-active { animation: g-in-next .95s var(--ease) both; }
-.app-gallery.is-ready[data-dir="prev"] .slide.is-active { animation-name: g-in-prev; }
-.app-gallery.is-ready .slide.is-active img { animation: g-drift var(--g-interval, 5s) linear both; }
-.app-gallery.is-ready .slide.is-leaving { animation: g-out .95s var(--ease) both; }
-.app-gallery::after { content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; opacity: 0;
-  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, .22) 50%, transparent 65%); transform: translateX(-100%); }
-.app-gallery.is-changing::after { animation: g-sweep 1s var(--ease) both; }
-@keyframes g-in-next {
-  from { clip-path: inset(0 0 0 100% round 14px); transform: scale(1.08); filter: blur(6px) saturate(1.4); }
-  to { clip-path: inset(0 0 0 0 round 0); transform: none; filter: none; }
-}
-@keyframes g-in-prev {
-  from { clip-path: inset(0 100% 0 0 round 14px); transform: scale(1.08); filter: blur(6px) saturate(1.4); }
-  to { clip-path: inset(0 0 0 0 round 0); transform: none; filter: none; }
-}
-@keyframes g-out { to { opacity: 0; transform: scale(.92); filter: blur(4px) brightness(.6); } }
-@keyframes g-drift { from { transform: scale(1); } to { transform: scale(1.045) translateX(-.8%); } }
-@keyframes g-sweep { 0% { opacity: 0; transform: translateX(-100%); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateX(100%); } }
+.app-gallery.is-ready .slide { transition: opacity .3s ease, visibility 0s .3s; }
+.app-gallery.is-ready .slide.is-active { transition: opacity .3s ease; }
 
 .app-gallery-nav { position: absolute; top: 50%; z-index: 4; width: 40px; height: 40px; margin-top: -20px; display: grid; place-items: center; border-radius: 50%;
   border: 1px solid rgba(255, 255, 255, .18); background: rgba(11, 18, 32, .55); color: #fff; cursor: pointer; backdrop-filter: blur(8px);
@@ -644,8 +651,7 @@ html.nap-locked, html.nap-locked body { overflow: hidden; overscroll-behavior: n
 @keyframes g-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 
 @media (prefers-reduced-motion: reduce) {
-  .app-gallery.is-ready .slide.is-active, .app-gallery.is-ready .slide.is-leaving, .app-gallery.is-ready .slide.is-active img, .app-gallery.is-changing::after { animation: none; }
-  .app-gallery-dot, .app-gallery-nav { transition: none; }
+  .app-gallery.is-ready .slide, .app-gallery-dot, .app-gallery-nav { transition: none; }
 }
 
 /* ---------- Architecture diagram (homelab case study) ---------- */

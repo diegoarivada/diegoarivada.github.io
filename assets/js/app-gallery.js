@@ -1,5 +1,5 @@
 // Screenshot galleries on apps.html. Each [data-gallery] rotates through its
-// .slide figures with a directional wipe, pauses on hover or focus, and only
+// .slide figures with a short crossfade, pauses on hover or focus, and only
 // auto-advances while it is on screen. Respects prefers-reduced-motion.
 (() => {
   'use strict';
@@ -15,7 +15,6 @@
     const label = g.getAttribute('aria-label') || 'Screenshots';
     let cur = 0;
     let timer = 0;
-    let leaveTimer = 0;
     let hovering = false;
     let focused = false;
     let inView = false;
@@ -25,15 +24,14 @@
       b.type = 'button';
       b.className = 'app-gallery-dot';
       b.setAttribute('aria-label', `${label}: show ${i + 1} of ${slides.length}`);
-      b.addEventListener('click', () => go(i, i > cur ? 'next' : 'prev'));
+      b.addEventListener('click', () => go(i));
       dotsWrap.appendChild(b);
       return b;
     });
 
-    function paint(prev) {
+    function paint() {
       slides.forEach((s, i) => {
         s.classList.toggle('is-active', i === cur);
-        s.classList.toggle('is-leaving', i === prev);
         s.setAttribute('aria-hidden', i === cur ? 'false' : 'true');
         s.setAttribute('aria-label', `${i + 1} of ${slides.length}`);
       });
@@ -41,13 +39,6 @@
         if (i === cur) d.setAttribute('aria-current', 'true');
         else d.removeAttribute('aria-current');
       });
-      if (prev !== undefined) {
-        g.classList.remove('is-changing');
-        void g.offsetWidth; // restart the sweep animation
-        g.classList.add('is-changing');
-        clearTimeout(leaveTimer);
-        leaveTimer = setTimeout(() => slides[prev].classList.remove('is-leaving'), 1000);
-      }
     }
 
     function running() {
@@ -61,25 +52,23 @@
       if (!run) return;
       void g.offsetWidth; // restart the progress fill on the active dot
       g.classList.add('is-running');
-      timer = setTimeout(() => go(cur + 1, 'next'), interval);
+      timer = setTimeout(() => go(cur + 1), interval);
     }
 
-    function go(i, dir) {
+    function go(i) {
       const next = (i + slides.length) % slides.length;
       if (next === cur) return;
-      const prev = cur;
       cur = next;
-      g.dataset.dir = dir;
-      paint(prev);
+      paint();
       schedule();
     }
 
-    g.querySelector('.app-gallery-nav.prev')?.addEventListener('click', () => go(cur - 1, 'prev'));
-    g.querySelector('.app-gallery-nav.next')?.addEventListener('click', () => go(cur + 1, 'next'));
+    g.querySelector('.app-gallery-nav.prev')?.addEventListener('click', () => go(cur - 1));
+    g.querySelector('.app-gallery-nav.next')?.addEventListener('click', () => go(cur + 1));
 
     g.addEventListener('keydown', (e) => {
-      if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1, 'next'); }
-      if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1, 'prev'); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); }
     });
 
     let startX = null;
@@ -88,7 +77,7 @@
       if (startX === null) return;
       const dx = e.clientX - startX;
       startX = null;
-      if (Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1), dx < 0 ? 'next' : 'prev');
+      if (Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1));
     });
 
     g.addEventListener('mouseenter', () => { hovering = true; schedule(); });

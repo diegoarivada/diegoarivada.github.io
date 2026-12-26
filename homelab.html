@@ -20,7 +20,7 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/rubik-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="assets/css/tokens.css?v=07747c3826" />
-  <link rel="stylesheet" href="assets/css/site.css?v=7f944208e8" />
+  <link rel="stylesheet" href="assets/css/site.css?v=0f47207001" />
   <script src="assets/js/theme-init.js?v=411765ce08"></script>
   <script src="assets/js/site.js?v=fdcec24700" defer></script>
   <script src="assets/js/ultrobot-status.js?v=04b397d2b3" defer></script>
@@ -122,23 +122,26 @@
 
   <section class="block" aria-labelledby="network">
     <div class="block-head"><div><h2 id="network">Network and servers</h2></div></div>
-    <div class="feature-list">
-      <div class="feature"><h3>UniFi Dream Machine Pro</h3><p>Routing, Wi-Fi, and firewall. IoT devices live on their own isolated VLAN, and every cross-network rule is a single, named allow.</p></div>
-      <div class="feature"><h3>Proxmox VE</h3><p>Hypervisor for Home Assistant, TrueNAS, and the always-on UltroBot control server. My VMs back up to TrueNAS every Sunday.</p></div>
-      <div class="feature"><h3>TrueNAS</h3><p>Network storage for media and snapshots. It holds the weekly Proxmox backups and UltroBot's nightly backups, on a share that can add files but never delete them.</p></div>
-      <div class="feature"><h3>Tailscale</h3><p>WireGuard-based mesh VPN. Proxmox acts as a subnet router, so I can reach the whole lab from anywhere without opening a single port.</p></div>
-      <div class="feature"><h3>Pi-hole on CasaOS</h3><p>Network-wide DNS filtering and ad blocking, running in Docker on Ubuntu 24.04 LTS.</p></div>
-      <div class="feature"><h3>Docker</h3><p>Containerized services that are easy to rebuild, update, and roll back.</p></div>
-    </div>
+    <dl class="spec-list">
+      <div><dt>UniFi Dream Machine Pro</dt><dd>Routing, Wi-Fi, and firewall. IoT devices live on their own isolated VLAN, and every cross-network rule is a single, named allow.</dd></div>
+      <div><dt>Proxmox VE</dt><dd>Hypervisor for Home Assistant, TrueNAS, and the always-on UltroBot control server. My VMs back up to TrueNAS every Sunday.</dd></div>
+      <div><dt>TrueNAS</dt><dd>Network storage for media and snapshots. It holds the weekly Proxmox backups and UltroBot's nightly backups, on a share that can add files but never delete them.</dd></div>
+      <div><dt>Tailscale</dt><dd>WireGuard-based mesh VPN. Proxmox acts as a subnet router, so I can reach the whole lab from anywhere without opening a single port.</dd></div>
+      <div><dt>Pi-hole on CasaOS</dt><dd>Network-wide DNS filtering and ad blocking, running in Docker on Ubuntu 24.04 LTS.</dd></div>
+      <div><dt>Docker</dt><dd>Containerized services that are easy to rebuild, update, and roll back.</dd></div>
+    </dl>
   </section>
 
   <section class="block" aria-labelledby="automation">
     <div class="block-head"><div><h2 id="automation">Smart home and alerts</h2></div></div>
-    <div class="feature-list">
-      <div class="feature"><h3>Home Assistant</h3><p>Runs the house, with custom YAML dashboards and themes that match this site.</p></div>
-      <div class="feature"><h3>Remote wake</h3><p>A Home Assistant button sends a Wake-on-LAN packet across VLANs, so the AI server can sleep and still come back on demand. If a sleep silently fails, Discord tells me.</p></div>
-      <div class="feature"><h3>Discord command center</h3><p>A private server for homelab alerts through webhooks, agent approvals, and results, plus a Claude Code session I can reach from my phone.</p></div>
-    </div>
+    <p class="muted wake-intro">Home Assistant runs the house, with custom YAML dashboards and themes that match this site. It also wakes the AI server, so that machine can sleep until there's work.</p>
+    <ol class="wake">
+      <li><strong>Work comes in</strong><p>The always-on control server gets a job that needs the AI server.</p></li>
+      <li><strong>Home Assistant</strong><p>Sends a Wake-on-LAN packet across VLANs.</p></li>
+      <li><strong>UltroLab Server</strong><p>Wakes up and does the work.</p></li>
+      <li><strong>Back to sleep</strong><p>It naps after 30 quiet minutes. If a sleep silently fails, Discord tells me.</p></li>
+    </ol>
+    <p class="muted wake-intro">Those alerts land in a private Discord server, next to agent approvals and results. A Claude Code session I can reach from my phone lives there too.</p>
   </section>
 
   <section class="block" aria-labelledby="ai">
@@ -173,14 +176,6 @@
         </ul>
         <p class="muted">I build web apps with React and Vite, desktop apps with Tauri and Rust, and small tools in Python.</p>
       </div>
-    </div>
-  </section>
-
-
-  <section class="block" aria-labelledby="future">
-    <div class="card open">
-      <h2 id="future">More to come</h2>
-      <p class="muted">As my lab grows, I'll share config guides, diagrams, and logs. I'm always learning and iterating, so follow along if you're into self-hosting, privacy-first tooling, or just building cool stuff.</p>
     </div>
   </section>
 </div>
